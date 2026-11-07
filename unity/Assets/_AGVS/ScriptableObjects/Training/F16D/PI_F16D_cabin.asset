@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F16D_cabin
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: cabin
+  _code: F16D-002
+  _title: "Cabin l\xE1i"
+  _category: Khung & cabin
+  _summary: "Cabin k\xEDn b\u1EB1ng th\xE9p \u1EDF \u0111\u1EA7u xe, k\xEDnh an to\xE0n xung quanh, c\u1EEDa ra v\xE0o hai b\xEAn h\xF4ng (ph\xEDa tr\xEAn c\xF3 c\u1EEDa k\xEDnh tr\u01B0\u1EE3t \u0111\u1EC3 th\xF4ng tho\xE1ng) v\xE0 h\u1EC7 th\u1ED1ng \u0111i\u1EC1u h\xF2a kh\xF4ng kh\xED."
+  _specs:
+  - _label: "K\u1EBFt c\u1EA5u"
+    _value: "Th\xE9p, lo\u1EA1i k\xEDn"
+    _unit: 
+  - _label: "C\u1EEDa ra v\xE0o"
+    _value: "2 (hai b\xEAn h\xF4ng)"
+    _unit: 
+  - _label: "Gh\u1EBF"
+    _value: "01 gh\u1EBF l\xE1i + 01 gh\u1EBF ph\u1EE5"
+    _unit: 
+  - _label: "Tay l\xE1i"
+    _value: "B\xEAn tr\xE1i xe"
+    _unit: 
+  - _label: "\u0110i\u1EC1u h\xF2a"
+    _value: "C\xF3"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "\u0110\u1EA7u xe (ph\xEDa tr\u01B0\u1EDBc), \u0111\u1EB7t tr\xEAn khung. V\xF4-l\u0103ng \u1EDF b\xEAn tr\xE1i cabin, c\u1EE5m c\xF4ng t\u1EAFc b\xEAn ph\u1EA3i ng\u01B0\u1EDDi l\xE1i."
+  _usage: "V\xE0o/ra b\u1EB1ng c\u1EEDa hai b\xEAn. Ch\u1EC9nh \u0111\u1ED9 cao gh\u1EBF l\xE1i tr\u01B0\u1EDBc khi ch\u1EA1y; m\u1EDF c\u1EEDa k\xEDnh tr\u01B0\u1EE3t \u0111\u1EC3 th\xF4ng tho\xE1ng, \u0111\xF3ng k\xEDn khi d\xF9ng \u0111i\u1EC1u h\xF2a."
+  _inspection: "Quan s\xE1t t\xECnh tr\u1EA1ng ngo\xE0i cabin: g\u01B0\u01A1ng v\u1EE1, k\xEDnh bi\u1EBFn d\u1EA1ng, g\u1EA1t m\u01B0a h\u1ECFng, c\xE1c b\u1ED9 ph\u1EADn bi\u1EBFn d\u1EA1ng/n\u1EE9t v\u1EE1 \u1EA3nh h\u01B0\u1EDFng \u0111\u1EBFn ho\u1EA1t \u0111\u1ED9ng c\u1EE7a xe."
+  _safetyNote: "Kh\xF4ng v\u1EADn h\xE0nh khi k\xEDnh ch\u1EAFn gi\xF3 n\u1EE9t v\u1EE1 l\xE0m h\u1EA1n ch\u1EBF t\u1EA7m nh\xECn."
+  _source: "M-096 m\u1EE5c 2.3.2.2 (tr. 2-3 \u2013 2-4); m\u1EE5c 7.4"

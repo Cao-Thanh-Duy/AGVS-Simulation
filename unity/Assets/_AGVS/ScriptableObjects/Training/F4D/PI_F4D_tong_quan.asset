@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_tong_quan
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: tong_quan
+  _code: F4D-017
+  _title: "Xe \u0111\u1EA7u k\xE9o h\xE0nh l\xFD BLISS-FOX F4D"
+  _category: "T\u1ED5ng quan"
+  _summary: "Xe \u0111\u1EA7u k\xE9o k\xE9o dolly, mo\xF3c h\xE0nh l\xFD v\xE0 thi\u1EBFt b\u1ECB kh\xF4ng t\u1EF1 h\xE0nh tr\xEAn s\xE2n \u0111\u1ED7. \u0110\u1ED9ng c\u01A1 diesel Cummins truy\u1EC1n m\xF4-men qua h\u1ED9p s\u1ED1 t\u1EF1 \u0111\u1ED9ng OKAMURA v\xE0 tr\u1EE5c c\xE1c-\u0111\u0103ng t\u1EDBi c\u1EA7u sau ch\u1EE7 \u0111\u1ED9ng; l\xE1i hai b\xE1nh tr\u01B0\u1EDBc c\xF3 tr\u1EE3 l\u1EF1c th\u1EE7y l\u1EF1c."
+  _specs:
+  - _label: "D\xE0i \xD7 r\u1ED9ng \xD7 cao (c\xF3 cabin)"
+    _value: "3.295 \xD7 1.440 \xD7 1.980"
+    _unit: mm
+  - _label: "Tr\u1ECDng l\u01B0\u1EE3ng"
+    _value: 3.700
+    _unit: kg
+  - _label: "T\u1ED1c \u0111\u1ED9 t\u1ED1i \u0111a"
+    _value: 27
+    _unit: km/h
+  - _label: "L\u1EF1c k\xE9o"
+    _value: 25
+    _unit: kN
+  - _label: "\u0110o\xE0n dolly t\u1ED1i \u0111a"
+    _value: 40
+    _unit: "t\u1EA5n"
+  - _label: "\u0110\u1ED9ng c\u01A1"
+    _value: Cummins QSF 2.8t3NA60, 43 kW
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Xe \u0111\u1EB7t gi\u1EEFa x\u01B0\u1EDFng, c\xF3 v\xF9ng c\u1ECDc ti\xEAu bao quanh."
+  _usage: "\u0110i quanh xe \u0111\u1EC3 t\xECm t\u1EEBng b\u1ED9 ph\u1EADn: nh\xECn v\xE0o b\u1ED9 ph\u1EADn \u0111\u1EC3 l\xE0m s\xE1ng, b\u1EA5m E \u0111\u1EC3 m\u1EDF th\u1EBB th\xF4ng tin. Ng\u1ED3i v\xE0o gh\u1EBF l\xE1i (nh\u1EAFm v\xE0o cabin ho\u1EB7c tay n\u1EAFm, b\u1EA5m F) \u0111\u1EC3 t\xECm hi\u1EC3u b\u1EA3ng \u0111\u1ED3ng h\u1ED3 v\xE0 c\xF4ng t\u1EAFc."
+  _inspection: "Tr\u01B0\u1EDBc ca: khung, k\xEDnh, g\u01B0\u01A1ng, \u0111\xE8n, g\u1EA1t m\u01B0a, thi\u1EBFt b\u1ECB PCCC; khoang \u0111\u1ED9ng c\u01A1 v\xE0 g\u1EA7m (d\u1EA7u, n\u01B0\u1EDBc l\xE0m m\xE1t, nhi\xEAn li\u1EC7u, d\xE2y cua-roa); d\u1EA7u tr\u1EE3 l\u1EF1c l\xE1i; l\u1ED1p v\xE0 \xE1p su\u1EA5t; th\u1EED phanh \u1EDF khu v\u1EF1c th\u1EED."
+  _safetyNote: "C\xE1c tr\u1ECB s\u1ED1 l\xE0 c\u1EE7a F4D trong M-095; kh\xF4ng \xE1p sang xe F16D."
+  _source: "M-095 m\u1EE5c 2.2 (tr. 2-1 \u2013 2-3); Ch.4 ki\u1EC3m tra tr\u01B0\u1EDBc ca"

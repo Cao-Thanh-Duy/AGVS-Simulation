@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_cong_tac_nguon
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: cong_tac_nguon
+  _code: F4D-014
+  _title: "C\xF4ng t\u1EAFc ngu\u1ED3n ch\xEDnh & h\u1EC7 th\u1ED1ng \u0111i\u1EC7n"
+  _category: "\u0110i\u1EC7n"
+  _summary: "C\xF4ng t\u1EAFc ng\u1EAFt/c\u1EA5p ngu\u1ED3n ch\xEDnh c\u1EE7a h\u1EC7 \u0111i\u1EC7n 12 V. H\u1EC7 \u0111i\u1EC7n g\u1ED3m 1 \u1EAFc-quy ch\xEC 12 V \u2013 40 Ah (kh\u1EDFi \u0111\u1ED9ng) v\xE0 m\xE1y ph\xE1t xoay chi\u1EC1u g\u1EAFn tr\xEAn \u0111\u1ED9ng c\u01A1 (n\u1EA1p b\xECnh, c\u1EA5p t\u1EA3i khi m\xE1y ch\u1EA1y)."
+  _specs:
+  - _label: "\u0110i\u1EC7n \xE1p"
+    _value: 12 V
+    _unit: 
+  - _label: "\u1EAEc-quy"
+    _value: "1 b\xECnh ch\xEC 12 V \u2013 40 Ah"
+    _unit: 
+  - _label: "M\xE1y ph\xE1t"
+    _value: "Xoay chi\u1EC1u, d\u1EABn \u0111\u1ED9ng t\u1EEB \u0111\u1ED9ng c\u01A1"
+    _unit: 
+  - _label: "\u0110\xE8n b\xE1o kh\xF4ng s\u1EA1c"
+    _value: "V\u1ECB tr\xED 4"
+    _unit: 
+  - _label: "B\u1EADt / t\u1EAFt"
+    _value: "Xoay n\xFAm \xBC v\xF2ng (OFF \u2194 ON)"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "B\xEAn ph\u1EA3i t\xE1p-l\xF4, c\xF3 nh\xE3n MAIN POWER / ON-OFF."
+  _usage: "\u0110\u1EA7u ca b\u1EADt ngu\u1ED3n ch\xEDnh r\u1ED3i m\u1EDBi b\u1EADt kh\xF3a \u0111i\u1EC7n; cu\u1ED1i ca t\u1EAFt m\xE1y, t\u1EAFt kh\xF3a \u0111i\u1EC7n r\u1ED3i ng\u1EAFt ngu\u1ED3n ch\xEDnh. Tr\xE1nh b\u1EADt ph\u1EE5 t\u1EA3i l\xE2u khi \u0111\u1ED9ng c\u01A1 t\u1EAFt."
+  _inspection: "C\u1ECDc b\xECnh ch\u1EAFc, s\u1EA1ch, kh\xF4ng \xF4-xy h\xF3a; d\xE2y \u0111ai m\xE1y ph\xE1t; \u0111\xE8n kh\xF4ng s\u1EA1c t\u1EAFt sau khi n\u1ED5 m\xE1y."
+  _safetyNote: "Tr\xE1nh ch\u1EADp c\u1EF1c; ch\u1EC9 b\u1EA3o d\u01B0\u1EE1ng \u0111i\u1EC7n \u0111\xFAng quy tr\xECnh. \u0110\xE8n kh\xF4ng s\u1EA1c s\xE1ng khi m\xE1y ch\u1EA1y \u2192 b\xE1o k\u1EF9 thu\u1EADt."
+  _source: "M-095 m\u1EE5c 2.3.2.6 (tr. 2-7); 3.1, 3.4; nh\xE3n c\xF4ng t\u1EAFc tr\xEAn m\xF4 h\xECnh 3D"

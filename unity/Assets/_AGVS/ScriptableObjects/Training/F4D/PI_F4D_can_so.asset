@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_can_so
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: can_so
+  _code: F4D-018
+  _title: "C\u1EA7n s\u1ED1 t\u1EF1 \u0111\u1ED9ng D/L/N/R"
+  _category: "\u0110i\u1EC1u khi\u1EC3n"
+  _summary: "C\u1EA7n s\u1ED1 ch\u1ECDn h\u01B0\u1EDBng v\xE0 c\u1EA5p truy\u1EC1n l\u1EF1c c\u1EE7a h\u1ED9p s\u1ED1 t\u1EF1 \u0111\u1ED9ng OKAMURA: D ti\u1EBFn th\xF4ng th\u01B0\u1EDDng, L ti\u1EBFn khi k\xE9o n\u1EB7ng ho\u1EB7c l\xEAn/xu\u1ED1ng d\u1ED1c, N trung h\xF2a, R l\xF9i."
+  _specs:
+  - _label: D
+    _value: "Ti\u1EBFn th\xF4ng th\u01B0\u1EDDng (s\xE2n b\u1EB1ng)"
+    _unit: 
+  - _label: L
+    _value: "Ti\u1EBFn khi k\xE9o n\u1EB7ng / d\u1ED1c"
+    _unit: 
+  - _label: N
+    _value: "Trung h\xF2a \u2014 kh\u1EDFi \u0111\u1ED9ng, d\u1EEBng"
+    _unit: 
+  - _label: R
+    _value: "L\xF9i"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Gi\u1EEFa hai gh\u1EBF, b\xEAn ph\u1EA3i ng\u01B0\u1EDDi l\xE1i."
+  _usage: "Gi\u1EEF phanh ch\xE2n, ch\u1ECDn s\u1ED1, x\xE1c nh\u1EADn \u0111\xE8n b\xE1o s\u1ED1 (v\u1ECB tr\xED 8), nh\u1EA3 phanh tay r\u1ED3i phanh ch\xE2n, t\u0103ng ga nh\u1EB9. D\u1EEBng: v\u1EC1 N r\u1ED3i g\xE0i phanh tay."
+  _inspection: "Ch\u1EC9 b\xE1o s\u1ED1 tr\xEAn b\u1EA3ng kh\u1EDBp v\u1ECB tr\xED c\u1EA7n; v\xE0o s\u1ED1 kh\xF4ng tr\u1EC5, kh\xF4ng tr\u01B0\u1EE3t, kh\xF4ng ti\u1EBFng l\u1EA1."
+  _safetyNote: "Kh\xF4ng \u0111\u1ED5i h\u01B0\u1EDBng khi xe c\xF2n \u0111ang chuy\u1EC3n \u0111\u1ED9ng. S\u1ED1 hi\u1EC3n th\u1ECB kh\xF4ng \u0111\xFAng \u2192 kh\xF4ng cho xe di chuy\u1EC3n."
+  _source: "M-095 m\u1EE5c 2.3.2.3 (tr. 2-4); 3.2\u20133.4 (tr. 3-2); Ch.7 (tr. 7-2). H\xE0nh tr\xECnh b\xE0n \u0111\u1EA1p phanh trong \"Xem ho\u1EA1t \u0111\u1ED9ng\" l\xE0 gi\xE1 tr\u1ECB minh ho\u1EA1"

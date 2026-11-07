@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F16D_khoa_dien
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: khoa_dien
+  _code: F16D-051
+  _title: "C\xF4ng t\u1EAFc \u0111i\u1EC7n ch\xEDnh (kh\xF3a \u0111i\u1EC7n)"
+  _category: "\u0110i\u1EC1u khi\u1EC3n"
+  _summary: "\u1ED4 kh\xF3a \u0111i\u1EC7n ch\xEDnh: OFF \u2192 ON (c\u1EA5p \u0111i\u1EC7n, m\u1ED9t s\u1ED1 \u0111\xE8n t\xEDn hi\u1EC7u s\xE1ng) \u2192 START (kh\u1EDFi \u0111\u1ED9ng); th\u1EA3 tay th\xEC t\u1EF1 tr\u1EA3 v\u1EC1 ON."
+  _specs:
+  - _label: "V\u1ECB tr\xED"
+    _value: OFF / ON / START
+    _unit: 
+  - _label: "G\xF3c xoay (theo v\u1EA1ch in tr\xEAn m\u1EB7t \u1ED5)"
+    _value: "OFF \u2192 ON 35\xB0, ON \u2192 START 32\xB0"
+    _unit: 
+  - _label: "Gi\u1EEF START t\u1ED1i \u0111a"
+    _value: 30
+    _unit: "gi\xE2y"
+  - _label: "Ch\u1EDD kh\u1EDFi \u0111\u1ED9ng l\u1EA1i"
+    _value: "\u2265 20"
+    _unit: "gi\xE2y"
+  - _label: "Kh\xF3a kh\u1EDFi \u0111\u1ED9ng"
+    _value: "Ch\u1EC9 n\u1ED5 m\xE1y khi c\u1EA7n s\u1ED1 \u1EDF N"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "B\u1EA3ng \u0111i\u1EC1u khi\u1EC3n b\xEAn ph\u1EA3i ng\u01B0\u1EDDi l\xE1i, g\xF3c d\u01B0\u1EDBi."
+  _usage: "\u0110\xF3ng c\xF4ng t\u1EAFc c\u1EAFt m\xE1t \u2192 phanh tay ON, c\u1EA7n s\u1ED1 N \u2192 xoay ON, ki\u1EC3m tra \u0111\xE8n \u2192 xoay START, n\u1ED5 m\xE1y th\xEC th\u1EA3 tay (ch\xECa t\u1EF1 v\u1EC1 ON). T\u1EAFt m\xE1y: v\u1EC1 N, phanh tay ON, xoay v\u1EC1 v\u1ECB tr\xED t\u1EAFt r\u1ED3i t\u1EAFt c\xF4ng t\u1EAFc c\u1EAFt m\xE1t."
+  _inspection: "Ki\u1EC3m tra kh\xF3a \u0111i\u1EC7n ch\xEDnh, c\xF4ng t\u1EAFc c\u1EAFt m\xE1t, c\xF4ng t\u1EAFc kh\u1EA9n c\u1EA5p (h\u1EC7 th\u1ED1ng \u0111i\u1EC7n)."
+  _safetyNote: "Kh\xF4ng gi\u1EEF START qu\xE1 30 gi\xE2y; kh\xF4ng n\u1ED5 th\xEC xoay ng\u01B0\u1EE3c chi\u1EC1u kim \u0111\u1ED3ng h\u1ED3 v\u1EC1 ON v\xE0 ch\u1EDD \xEDt nh\u1EA5t 20 gi\xE2y. V\xF2ng tua ~800 v/ph trong \"Xem ho\u1EA1t \u0111\u1ED9ng\" l\xE0 gi\xE1 tr\u1ECB minh ho\u1EA1."
+  _source: "M-096 m\u1EE5c 2.3.2.13 (tr. 2-9), 2.4.12 v\u1ECB tr\xED 17 (tr. 2-19), 2.5.1 (tr. 2-20 \u2013 2-21), 2.5.5 (tr. 2-22); m\u1EE5c 7.1"

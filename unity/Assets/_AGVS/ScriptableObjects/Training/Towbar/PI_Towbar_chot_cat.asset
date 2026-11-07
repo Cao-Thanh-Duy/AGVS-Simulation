@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Towbar_chot_cat
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: chot_cat
+  _code: CK-07
+  _title: "Ch\u1ED1t b\u1EA3o v\u1EC7 (shear pin)"
+  _category: "An to\xE0n"
+  _summary: "Ch\u1ED1t c\u1EAFt l\u1EAFp \u1EDF \u0111\u1EA7u k\xE9o c\u1EE7a c\u1EA7n, c\xF3 \u0111\u01B0\u1EDDng k\xEDnh kh\xF4ng ti\xEAu chu\u1EA9n. Ch\u1ED1t \u0111\u01B0\u1EE3c t\xEDnh to\xE1n \u0111\u1EC3 b\u1ECB c\u1EAFt \u0111\u1EE9t (g\xE3y) tr\u01B0\u1EDBc khi l\u1EF1c k\xE9o, l\u1EF1c \u0111\u1EA9y ho\u1EB7c l\u1EF1c xo\u1EAFn l\xEAn c\xE0ng tr\u01B0\u1EDBc t\xE0u bay v\u01B0\u1EE3t gi\u1EDBi h\u1EA1n cho ph\xE9p \u2014 hy sinh ch\u1ED1t \u0111\u1EC3 b\u1EA3o v\u1EC7 c\xE0ng m\u0169i."
+  _specs:
+  - _label: "\u0110\u01B0\u1EDDng k\xEDnh"
+    _value: "Kh\xF4ng ti\xEAu chu\u1EA9n (ri\xEAng t\u1EEBng lo\u1EA1i c\u1EA7n)"
+    _unit: 
+  - _label: "B\u1ECB c\u1EAFt khi"
+    _value: "Qu\xE1 t\u1EA3i k\xE9o / \u0111\u1EA9y / xo\u1EAFn"
+    _unit: 
+  - _label: "D\u1EE5ng c\u1EE5 thay"
+    _value: "C\u1EDD-l\xEA c\u1EE1 10\u201314 (m\u1ED9t s\u1ED1 lo\u1EA1i)"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "T\u1EA5m n\u1ED1i gi\u1EEFa th\xE2n \u1ED1ng v\xE0 \u0111\u1EA7u m\xF3c n\u1ED1i (m\xE0u \u0111\u1ECF)."
+  _usage: "Khi ch\u1ED1t \u0111\u1EE9t: d\u1EEBng ngay, b\xE1o ng\u01B0\u1EDDi ch\u1EC9 huy. Thay ch\u1ED1t: th\xE1o c\u1EA7n kh\u1ECFi xe, h\u1EA1 b\xE1nh \u0111\u1EE1 c\u1EA7n, \u0111\u01B0a xe ra, n\xE2ng m\u0169i c\u1EA7n, m\u1EDF kho\xE1 v\xE0 r\xFAt c\u1EA7n ra; thay ch\u1ED1t \u0111\xFAng quy c\xE1ch r\u1ED3i m\xF3c n\u1ED1i l\u1EA1i."
+  _inspection: "Ch\u1ED1t \u0111\xFAng m\xE3, nguy\xEAn v\u1EB9n, l\u1EAFp \u0111\u1EE7, kh\xF4ng b\u1ECB thay b\u1EB1ng bu-l\xF4ng ho\u1EB7c ch\u1ED1t th\u01B0\u1EDDng."
+  _safetyNote: "Kh\xF4ng t\xE1i s\u1EED d\u1EE5ng ch\u1ED1t \u0111\xE3 bi\u1EBFn d\u1EA1ng/\u0111\u1EE9t; x\xE1c \u0111\u1ECBnh nguy\xEAn nh\xE2n qu\xE1 t\u1EA3i tr\u01B0\u1EDBc khi thay."
+  _source: "M-096 m\u1EE5c 12.3.6, 12.5.3, 12.6 (tr. 12-5, 12-9, 12-11); Danh m\u1EE5c linh ki\u1EC7n (Thi\u1EBFt b\u1ECB li\xEAn quan)"

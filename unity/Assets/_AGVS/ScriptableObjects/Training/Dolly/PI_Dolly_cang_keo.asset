@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Dolly_cang_keo
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: cang_keo
+  _code: DL-10
+  _title: "C\xE0ng k\xE9o ch\u1EEF A & v\xF2ng k\xE9o"
+  _category: "Li\xEAn k\u1EBFt"
+  _summary: "C\xE0ng ch\u1EEF A l\u1EAFp ph\xEDa tr\u01B0\u1EDBc dolly, th\u1EB3ng g\xF3c v\u1EDBi chi\u1EC1u ti\u1EBFn l\xF9i, truy\u1EC1n l\u1EF1c k\xE9o t\u1EEB xe \u0111\u1EA7u k\xE9o (ho\u1EB7c dolly ph\xEDa tr\u01B0\u1EDBc). V\xF2ng k\xE9o \u1EDF m\xFAt c\xE0ng c\u1EAFm v\xE0o ch\u1ED1t m\xF3c k\xE9o; nh\u1EA5c c\xE0ng d\u1EF1ng \u0111\u1EE9ng l\xEAn th\xEC dolly phanh."
+  _specs:
+  - _label: "Ki\u1EC3u"
+    _value: "C\xE0ng ch\u1EEF A"
+    _unit: 
+  - _label: "N\u1ED1i v\u1EDBi"
+    _value: "M\xF3c k\xE9o sau F4D / dolly ph\xEDa tr\u01B0\u1EDBc"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "\u0110\u1EA7u dolly, b\u1EA3n l\u1EC1 \u1EDF c\u1EA7u tr\u01B0\u1EDBc, v\xF2ng k\xE9o \u1EDF m\xFAt c\xE0ng."
+  _usage: "C\u0103n v\xF2ng c\xE0ng v\xE0o h\u1ECDng m\xF3c k\xE9o, h\u1EA1 ch\u1ED1t ch\u1EB7n h\u1EBFt h\xE0nh tr\xECnh v\xE0 ki\u1EC3m tra kho\xE1; v\u1EDBi dolly, h\u1EA1 c\xE0ng v\u1EC1 v\u1ECB tr\xED l\xE0m vi\u1EC7c theo thi\u1EBFt k\u1EBF."
+  _inspection: "C\xE0ng ch\u1EEF A kh\xF4ng m\u1EA5t bu-l\xF4ng gi\u1EEF, ch\u1ED1t kh\xF4ng r\u01A1 l\u1ECFng; v\xF2ng k\xE9o kh\xF4ng m\xF2n, bi\u1EBFn d\u1EA1ng."
+  _safetyNote: "Kh\xF4ng k\xE9o khi c\xE0ng ch\u01B0a kho\xE1 ho\u1EB7c b\u1ECB cong. Kh\xF4ng \u0111\u1EE9ng gi\u1EEFa xe v\xE0 dolly khi l\xF9i \u0111\u1EA5u n\u1ED1i."
+  _source: "M-095 PL2 m\u1EE5c 3c, 5 \"C\xE0ng ch\u1EEF A\" (tr. 9-10 \u2013 9-11); Danh m\u1EE5c linh ki\u1EC7n (Thi\u1EBFt b\u1ECB li\xEAn quan)"

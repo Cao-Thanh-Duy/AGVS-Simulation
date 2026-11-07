@@ -1,0 +1,6 @@
+{
+    "name": "AGVS.Vehicles",
+    "rootNamespace": "AGVS.Vehicles",
+    "references": ["AGVS.Core", "Unity.InputSystem"],
+    "autoReferenced": true
+}

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F16D_ban_dap_phanh
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: ban_dap_phanh
+  _code: F16D-028
+  _title: "B\xE0n \u0111\u1EA1p phanh"
+  _category: "\u0110i\u1EC1u khi\u1EC3n"
+  _summary: "B\xE0n \u0111\u1EA1p phanh ch\xEDnh (v\u1ECB tr\xED 2): phanh \u0111\u0129a \u01B0\u1EDBt l\u1EAFp trong c\u1EA3 c\u1EA7u tr\u01B0\u1EDBc v\xE0 c\u1EA7u sau, d\u1EABn \u0111\u1ED9ng th\u1EE7y l\u1EF1c ho\xE0n to\xE0n."
+  _specs:
+  - _label: "V\u1ECB tr\xED"
+    _value: "2 \u2014 c\u1EA1nh b\xE0n \u0111\u1EA1p ga"
+    _unit: 
+  - _label: "Lo\u1EA1i phanh"
+    _value: "\u0110\u0129a \u01B0\u1EDBt, th\u1EE7y l\u1EF1c"
+    _unit: 
+  - _label: "M\u1EA1ch phanh"
+    _value: "3 m\u1EA1ch ri\xEAng: ch\xEDnh, tay, d\u1EF1 ph\xF2ng"
+    _unit: 
+  - _label: "H\xE0nh tr\xECnh t\u1EF1 do"
+    _value: "1\u20132 cm (tham kh\u1EA3o)"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "S\xE0n cabin, b\xEAn tr\xE1i b\xE0n \u0111\u1EA1p ga."
+  _usage: "\u0110\u1EA1p m\u1EA1nh phanh tr\u01B0\u1EDBc khi nh\u1EA3 phanh tay v\xE0 c\xE0i s\u1ED1; d\u1EEBng xe b\u1EB1ng c\xE1ch \u0111\u1EA1p phanh t\u1EEB t\u1EEB."
+  _inspection: "Th\u1EED \u1EDF b\xE0n th\u1EED ho\u1EB7c khu v\u1EF1c ri\xEAng: ch\u1EA1y kho\u1EA3ng 5 km/h, \u0111\u1EA1p t\u1EEB t\u1EEB h\u1EBFt h\xE0nh tr\xECnh r\u1ED3i nh\u1EA3, ki\u1EC3m tra qu\xE3ng d\u1EEBng. Ki\u1EC3m tra h\xE0nh tr\xECnh t\u1EF1 do 1\u20132 cm."
+  _safetyNote: "C\xF3 bi\u1EC7n ph\xE1p ph\xF2ng m\u1EA5t phanh khi th\u1EED. H\u1EC7 th\u1ED1ng phanh d\u1EF1 ph\xF2ng d\xF9ng b\xECnh t\xEDch \xE1p th\u1EE7y l\u1EF1c."
+  _source: "M-096 m\u1EE5c 2.3.2.9, 2.4.1 (tr. 2-6, 2-10); m\u1EE5c 7.4 (tr. 7-4)"

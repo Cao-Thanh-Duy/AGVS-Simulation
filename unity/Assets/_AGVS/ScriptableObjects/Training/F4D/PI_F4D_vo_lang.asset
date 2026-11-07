@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_vo_lang
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: vo_lang
+  _code: F4D-021
+  _title: "V\xF4-l\u0103ng & tr\u1EE3 l\u1EF1c l\xE1i"
+  _category: "\u0110i\u1EC1u khi\u1EC3n"
+  _summary: "V\xF4-l\u0103ng \u0111i\u1EC1u khi\u1EC3n h\u01B0\u1EDBng hai b\xE1nh tr\u01B0\u1EDBc qua h\u1EC7 th\u1ED1ng l\xE1i tr\u1EE3 l\u1EF1c th\u1EE7y l\u1EF1c \u2014 gi\u1EA3m l\u1EF1c c\u1EA7n \u0111\u1EC3 \u0111\xE1nh l\xE1i khi k\xE9o \u0111o\xE0n mo\xF3c."
+  _specs:
+  - _label: "B\xE1nh l\xE1i"
+    _value: "2 b\xE1nh tr\u01B0\u1EDBc"
+    _unit: 
+  - _label: "Tr\u1EE3 l\u1EF1c"
+    _value: "Th\u1EE7y l\u1EF1c"
+    _unit: 
+  - _label: "D\u1EA7u tr\u1EE3 l\u1EF1c"
+    _value: DEXRON II
+    _unit: 
+  - _label: "B\xE1n k\xEDnh quay nh\u1ECF nh\u1EA5t"
+    _value: 3.000
+    _unit: mm
+  - _label: "\u0110\xE1nh h\u1EBFt l\xE1i"
+    _value: "~1 v\xF2ng (minh ho\u1EA1)"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Tr\u01B0\u1EDBc gh\u1EBF l\xE1i, b\xEAn tr\xE1i cabin."
+  _usage: "\u0110\xE1nh l\xE1i \xEAm, quan s\xE1t m\u0169i xe v\xE0 ph\u1EA7n \u0111u\xF4i/\u0111o\xE0n mo\xF3c khi b\u1EBB l\xE1i; tr\u1EA3 l\xE1i \xEAm."
+  _inspection: "Ki\u1EC3m tra d\u1EA7u tr\u1EE3 l\u1EF1c: n\u1ED5 m\xE1y, \u0111\xE1nh l\xE1i tr\xE1i/ph\u1EA3i/v\u1EC1 gi\u1EEFa, t\u1EAFt m\xE1y, lau th\u01B0\u1EDBc r\u1ED3i \u0111\u1ECDc \u2014 m\u1EE9c gi\u1EEFa Min\u2013Max. V\xF4-l\u0103ng kh\xF4ng r\u01A1, kh\xF4ng l\u1EC7ch, kh\xF4ng ti\u1EBFng l\u1EA1."
+  _safetyNote: "L\xE1i n\u1EB7ng, m\u1EA5t tr\u1EE3 l\u1EF1c ho\u1EB7c kh\xF4ng \u0111\xE1p \u1EE9ng \u2192 ng\u1EEBng khai th\xE1c."
+  _source: "M-095 m\u1EE5c 2.2.1, 2.3.2.4 (tr. 2-1, 2-5); 4-5 \u2013 4-6. S\u1ED1 v\xF2ng v\xF4-l\u0103ng v\xE0 g\xF3c b\xE1nh trong \"Xem ho\u1EA1t \u0111\u1ED9ng\" l\xE0 gi\xE1 tr\u1ECB minh ho\u1EA1"

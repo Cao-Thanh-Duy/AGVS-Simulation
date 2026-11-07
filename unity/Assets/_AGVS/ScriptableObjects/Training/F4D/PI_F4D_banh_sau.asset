@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_banh_sau
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: banh_sau
+  _code: F4D-009
+  _title: "B\xE1nh sau & c\u1EA7u ch\u1EE7 \u0111\u1ED9ng"
+  _category: "B\xE1nh & l\xE1i"
+  _summary: "Hai b\xE1nh sau l\u1EAFp tr\xEAn c\u1EA7u sau ch\u1EE7 \u0111\u1ED9ng: nh\u1EADn m\xF4-men t\u1EEB tr\u1EE5c c\xE1c-\u0111\u0103ng, gi\u1EA3m t\u1ED1c v\xE0 chia l\u1EF1c k\xE9o xu\u1ED1ng m\u1EB7t s\xE2n \u0111\u1ED7."
+  _specs:
+  - _label: "S\u1ED1 b\xE1nh"
+    _value: 2
+    _unit: 
+  - _label: "C\u1EE1 l\u1ED1p"
+    _value: 7.00/15
+    _unit: 
+  - _label: "\xC1p su\u1EA5t t\u1ED1i \u0111a"
+    _value: 80
+    _unit: psi
+  - _label: "C\u1EA7u"
+    _value: "C\u1EA7u sau ch\u1EE7 \u0111\u1ED9ng"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "D\u01B0\u1EDBi cabin, hai b\xEAn ph\xEDa sau xe."
+  _usage: "T\u0103ng ga t\u1EEB t\u1EEB sau khi nh\u1EA3 phanh \u0111\u1EC3 tr\xE1nh tr\u01B0\u1EE3t b\xE1nh v\xE0 gi\u1EADt c\xE0ng mo\xF3c."
+  _inspection: "Gai l\u1ED1p, \xE1p su\u1EA5t (t\u1ED1i \u0111a 80 psi), v\u1EBFt c\u1EAFt, \u0111ai \u1ED1c, r\xF2 d\u1EA7u moay-\u01A1; c\u1EA7u sau kh\xF4ng r\xF2 d\u1EA7u, kh\xF4ng ti\u1EBFng h\xFA/g\xF5."
+  _safetyNote: "Tr\u01B0\u1EE3t b\xE1nh l\xE0m gi\u1EA3m kh\u1EA3 n\u0103ng k\xE9o v\xE0 ki\u1EC3m so\xE1t \u0111o\xE0n xe. Kh\xF4ng ch\u1EA1y khi thi\u1EBFu d\u1EA7u c\u1EA7u ho\u1EB7c c\xF3 ti\u1EBFng g\xF5 l\u1EDBn."
+  _source: "M-095 m\u1EE5c 2.3.2.3 (tr. 2-4 \u2013 2-5); Ch.4 (tr. 4-1 \u2013 4-2)"

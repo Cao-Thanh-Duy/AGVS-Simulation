@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Dolly_loi_di
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: loi_di
+  _code: DL-04
+  _title: "L\u1ED1i \u0111i gi\u1EEFa (s\xE0n thao t\xE1c)"
+  _category: "S\xE0n"
+  _summary: "M\u1EB7t s\xE0n b\u1ED1 tr\xED gi\u1EEFa 2 d\xE3y con l\u0103n \u0111\u1EC3 ng\u01B0\u1EDDi x\u1EBFp d\u1EE1 \u0111i l\u1EA1i, \u0111\u1EA9y v\xE0 hi\u1EC7u ch\u1EC9nh v\u1ECB tr\xED th\xF9ng tr\xEAn dolly khi c\u1EA7n."
+  _specs:
+  - _label: "V\u1ECB tr\xED"
+    _value: "Gi\u1EEFa 2 d\xE3y con l\u0103n"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "D\u1EA3i t\u1EA5m ch\u1ED1ng tr\u01B0\u1EE3t ch\u1EA1y d\u1ECDc gi\u1EEFa s\xE0n, gi\u1EEFa 2 d\xE3y con l\u0103n."
+  _usage: "Ch\u1EC9 b\u01B0\u1EDBc l\xEAn khi dolly \u0111\xE3 d\u1EEBng h\u1EB3n v\xE0 phanh; \u0111\u1EE9ng tr\xEAn l\u1ED1i \u0111i, kh\xF4ng \u0111\u1EE9ng tr\xEAn con l\u0103n."
+  _inspection: "T\u1EA5m s\xE0n kh\xF4ng th\u1EE7ng, kh\xF4ng tr\u01A1n tr\u01B0\u1EE3t, kh\xF4ng l\u1ECFng."
+  _safetyNote: "Kh\xF4ng \u0111\u1EE9ng tr\xEAn dolly khi \u0111o\xE0n \u0111ang di chuy\u1EC3n."
+  _source: "M-095 PL2 m\u1EE5c 3a (tr. 9-9)"

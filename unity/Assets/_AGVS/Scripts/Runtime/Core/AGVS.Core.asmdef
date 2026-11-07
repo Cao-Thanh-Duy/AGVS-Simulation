@@ -1,0 +1,7 @@
+{
+    "name": "AGVS.Core",
+    "rootNamespace": "AGVS.Core",
+    "references": [],
+    "autoReferenced": true,
+    "noEngineReferences": false
+}

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F16D_den_hau
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: den_hau
+  _code: F16D-025
+  _title: "C\u1EE5m \u0111\xE8n h\u1EADu"
+  _category: "\u0110\xE8n & t\xEDn hi\u1EC7u"
+  _summary: "D\u1EA3i \u0111\xE8n \u1EDF \u0111u\xF4i xe g\u1ED3m \u0111\xE8n h\u1EADu/phanh (\u0111\u1ECF), xi-nhan (cam) v\xE0 \u0111\xE8n tr\u1EAFng, b\xE1o hi\u1EC7u cho ng\u01B0\u1EDDi v\xE0 ph\u01B0\u01A1ng ti\u1EC7n ph\xEDa sau."
+  _specs:
+  - _label: "\u0110\xE8n \u0111\u1ECF"
+    _value: "H\u1EADu, phanh"
+    _unit: 
+  - _label: "\u0110\xE8n cam"
+    _value: "Xi-nhan, kh\u1EA9n nguy"
+    _unit: 
+  - _label: "\u0110\xE8n tr\u1EAFng"
+    _value: "L\xF9i / chi\u1EBFu s\xE1ng sau"
+    _unit: 
+  - _label: "\u0110\xE8n ch\u1ED1ng m\xF9 sau"
+    _value: "C\xF4ng t\u1EAFc v\u1ECB tr\xED 23"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "D\u1EA3i \u0111\xE8n ngang \u0111u\xF4i xe, ph\xEDa tr\xEAn m\xF3c k\xE9o sau."
+  _usage: "Ho\u1EA1t \u0111\u1ED9ng theo c\xF4ng t\u1EAFc \u0111\xE8n v\xE0 xi-nhan; b\u1EADt \u0111\xE8n ch\u1ED1ng m\xF9 sau khi t\u1EA7m nh\xECn k\xE9m."
+  _inspection: "\u0110\xE8n s\xE1ng \u0111\u1EE7, k\xEDnh \u0111\xE8n s\u1EA1ch, kh\xF4ng n\u1EE9t v\u1EE1."
+  _safetyNote: "Khi l\xF9i ho\u1EB7c \u0111\u1EA9y t\xE0u bay, \u0111\xE8n ph\xEDa sau ph\u1EA3i ho\u1EA1t \u0111\u1ED9ng \u0111\u1EC3 ng\u01B0\u1EDDi kh\xE1c nh\u1EADn bi\u1EBFt."
+  _source: "M-096 m\u1EE5c 2.4.12 v\u1ECB tr\xED 23 (tr. 2-20); m\u1EE5c 7.1"

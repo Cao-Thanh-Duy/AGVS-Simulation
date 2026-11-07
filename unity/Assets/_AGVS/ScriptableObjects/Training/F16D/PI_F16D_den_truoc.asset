@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F16D_den_truoc
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: den_truoc
+  _code: F16D-025
+  _title: "C\u1EE5m \u0111\xE8n tr\u01B0\u1EDBc"
+  _category: "\u0110\xE8n & t\xEDn hi\u1EC7u"
+  _summary: "C\u1EE5m \u0111\xE8n \u1EDF \u0111\u1EA7u xe g\u1ED3m \u0111\xE8n pha/c\u1ED1t/d\u1EEBng \u0111\u1ED7 (tr\u1EAFng) v\xE0 \u0111\xE8n xi-nhan, kh\u1EA9n nguy (cam): chi\u1EBFu s\xE1ng khi l\xE0m vi\u1EC7c ban \u0111\xEAm v\xE0 b\xE1o h\u01B0\u1EDBng di chuy\u1EC3n."
+  _specs:
+  - _label: "\u0110\xE8n tr\u1EAFng"
+    _value: "Pha, c\u1ED1t, d\u1EEBng \u0111\u1ED7"
+    _unit: 
+  - _label: "\u0110\xE8n cam"
+    _value: "Xi-nhan, kh\u1EA9n nguy"
+    _unit: 
+  - _label: "C\xF4ng t\u1EAFc \u0111\xE8n c\u1ED1t / d\u1EEBng \u0111\u1ED7"
+    _value: "V\u1ECB tr\xED 11"
+    _unit: 
+  - _label: "C\xF4ng t\u1EAFc \u0111\xE8n pha"
+    _value: "V\u1ECB tr\xED 14"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "D\u1EA3i \u0111\xE8n ngang \u0111\u1EA7u xe, d\u01B0\u1EDBi k\xEDnh ch\u1EAFn gi\xF3, ph\xEDa tr\xEAn m\xF3c k\xE9o tr\u01B0\u1EDBc."
+  _usage: "\u0110\xE8n c\u1ED1t/d\u1EEBng \u0111\u1ED7 b\u1EB1ng c\xF4ng t\u1EAFc 3 v\u1ECB tr\xED (11), \u0111\xE8n pha b\u1EB1ng c\xF4ng t\u1EAFc 14; nh\xE1y pha v\xE0 xi-nhan b\u1EB1ng c\xF4ng t\u1EAFc tr\xEAn tr\u1EE5c l\xE1i; \u0111\xE8n kh\u1EA9n nguy b\u1EB1ng c\xF4ng t\u1EAFc 12."
+  _inspection: "\u0110\xE8n s\xE1ng \u0111\u1EE7, chao \u0111\xE8n kh\xF4ng n\u1EE9t v\u1EE1; th\u1EED xi-nhan v\xE0 \u0111\xE8n kh\u1EA9n nguy tr\u01B0\u1EDBc khi di chuy\u1EC3n."
+  _safetyNote: "Ban \u0111\xEAm lu\xF4n b\u1EADt \u0111\xE8n v\xE0 \u0111\xE8n nh\u1EADn bi\u1EBFt khi di chuy\u1EC3n tr\xEAn s\xE2n \u0111\u1ED7."
+  _source: "M-096 m\u1EE5c 2.4.12 (tr. 2-19); m\u1EE5c 7.1, 7.3"

@@ -1,0 +1,6 @@
+{
+    "name": "AGVS.Training",
+    "rootNamespace": "AGVS.Training",
+    "references": ["AGVS.Core", "AGVS.Networking", "AGVS.UI", "AGVS.Scenarios", "AGVS.Vehicles", "Unity.InputSystem", "UnityEngine.UI", "Unity.TextMeshPro", "PrimeTween.Runtime", "Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime"],
+    "autoReferenced": true
+}

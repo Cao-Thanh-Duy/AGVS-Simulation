@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_cabin
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: cabin
+  _code: 
+  _title: "Cabin l\xE1i"
+  _category: Khung & cabin
+  _summary: "Cabin hai ch\u1ED7 ng\u1ED3i \u0111\u1EB7t sau n\u1EAFp m\xE1y, c\xF3 k\xEDnh ch\u1EAFn gi\xF3 tr\u01B0\u1EDBc v\xE0 k\xEDnh sau, hai b\xEAn \u0111\u1EC3 m\u1EDF (kh\xF4ng c\xF3 c\u1EEDa) v\u1EDBi tay n\u1EAFm l\xEAn xu\u1ED1ng. Tr\xEAn n\xF3c c\xF3 \u0111\xE8n nh\u1EADn bi\u1EBFt, sau n\xF3c c\xF3 \u0111\xE8n l\xE0m vi\u1EC7c."
+  _specs:
+  - _label: "Chi\u1EC1u cao xe c\xF3 cabin"
+    _value: 1.980
+    _unit: mm
+  - _label: "Gh\u1EBF"
+    _value: "01 gh\u1EBF l\xE1i + 01 gh\u1EBF ph\u1EE5"
+    _unit: 
+  - _label: "Tay l\xE1i"
+    _value: "B\xEAn tr\xE1i"
+    _unit: 
+  - _label: "K\xEDnh"
+    _value: "K\xEDnh ch\u1EAFn gi\xF3 + k\xEDnh sau, c\xF3 g\u1EA1t m\u01B0a"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Gi\u1EEFa xe, ngay sau n\u1EAFp m\xE1y. Ng\u01B0\u1EDDi l\xE1i l\xEAn xu\u1ED1ng \u1EDF ph\xEDa tr\xE1i (ph\xEDa v\xF4-l\u0103ng)."
+  _usage: "N\u1EAFm tay n\u1EAFm hai b\xEAn \u0111\u1EC3 l\xEAn xu\u1ED1ng xe. Trong m\xF4 ph\u1ECFng: nh\u1EAFm v\xE0o cabin ho\u1EB7c tay n\u1EAFm v\xE0 b\u1EA5m F \u0111\u1EC3 ng\u1ED3i v\xE0o gh\u1EBF l\xE1i, b\u1EA5m F l\u1EA7n n\u1EEFa \u0111\u1EC3 ra."
+  _inspection: "Quan s\xE1t k\xEDnh ch\u1EAFn gi\xF3, k\xEDnh sau kh\xF4ng n\u1EE9t v\u1EE1; g\u01B0\u01A1ng, \u0111\xE8n, g\u1EA1t m\u01B0a c\xF2n \u0111\u1EE7 v\xE0 ho\u1EA1t \u0111\u1ED9ng."
+  _safetyNote: "Ch\u1EC9 l\xEAn/xu\u1ED1ng xe khi xe \u0111\xE3 d\u1EEBng h\u1EB3n, c\u1EA7n s\u1ED1 N v\xE0 phanh tay \u0111\xE3 g\xE0i."
+  _source: "Theo m\xF4 h\xECnh 3D; M-095 Ch.4 (ki\u1EC3m tra k\xEDnh, g\u01B0\u01A1ng, g\u1EA1t m\u01B0a tr\u01B0\u1EDBc ca)"

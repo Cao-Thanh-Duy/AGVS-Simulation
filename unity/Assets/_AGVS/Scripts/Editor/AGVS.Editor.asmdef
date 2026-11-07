@@ -1,0 +1,7 @@
+{
+    "name": "AGVS.Editor",
+    "rootNamespace": "AGVS.Editor",
+    "references": ["AGVS.Core", "AGVS.UI", "AGVS.Training", "AGVS.Vehicles", "AGVS.Scenarios", "Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime", "UnityEngine.UI", "Unity.InputSystem", "Unity.TextMeshPro", "PrimeTween.Runtime"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}

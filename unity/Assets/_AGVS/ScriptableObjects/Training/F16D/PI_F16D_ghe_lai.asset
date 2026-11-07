@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F16D_ghe_lai
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: ghe_lai
+  _code: F16D-002
+  _title: "Gh\u1EBF l\xE1i & d\xE2y an to\xE0n"
+  _category: "Ti\u1EC7n nghi cabin"
+  _summary: "Gh\u1EBF l\xE1i \u0111i\u1EC1u ch\u1EC9nh \u0111\u01B0\u1EE3c \u0111\u1ED9 cao, c\xF3 tay v\u1ECBn v\xE0 d\xE2y an to\xE0n; cabin c\xF3 th\xEAm 01 gh\u1EBF ph\u1EE5 l\xE1i."
+  _specs:
+  - _label: "\u0110i\u1EC1u ch\u1EC9nh"
+    _value: "\u0110\u1ED9 cao"
+    _unit: 
+  - _label: "D\xE2y an to\xE0n"
+    _value: "C\xF3"
+    _unit: 
+  - _label: "Gh\u1EBF ph\u1EE5"
+    _value: 01
+    _unit: 
+  _image: {fileID: 0}
+  _location: "B\xEAn tr\xE1i cabin, sau v\xF4-l\u0103ng."
+  _usage: "Ch\u1EC9nh \u0111\u1ED9 cao \u0111\u1EC3 v\u1EDBi t\u1EDBi b\xE0n \u0111\u1EA1p v\xE0 nh\xECn r\xF5 ph\xEDa tr\u01B0\u1EDBc; th\u1EAFt d\xE2y an to\xE0n tr\u01B0\u1EDBc khi ch\u1EA1y."
+  _inspection: "Gh\u1EBF ch\u1EAFc ch\u1EAFn, c\u01A1 c\u1EA5u ch\u1EC9nh v\xE0 d\xE2y an to\xE0n ho\u1EA1t \u0111\u1ED9ng."
+  _safetyNote: "Th\u1EAFt d\xE2y an to\xE0n trong su\u1ED1t th\u1EDDi gian \u0111i\u1EC1u khi\u1EC3n xe."
+  _source: "M-096 m\u1EE5c 2.3.2.2 (tr. 2-3)"

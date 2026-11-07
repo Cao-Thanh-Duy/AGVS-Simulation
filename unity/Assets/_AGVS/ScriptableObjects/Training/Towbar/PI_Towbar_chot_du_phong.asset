@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Towbar_chot_du_phong
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: chot_du_phong
+  _code: CK-08
+  _title: "Ch\u1ED1t d\u1EF1 ph\xF2ng & gi\xE1 gi\u1EEF"
+  _category: "An to\xE0n"
+  _summary: "Ch\u1ED1t an to\xE0n d\u1EF1 ph\xF2ng (1 ho\u1EB7c 2 c\xE1i tu\u1EF3 lo\u1EA1i c\u1EA7n) c\u1EAFm s\u1EB5n tr\xEAn gi\xE1 b\u1EAFt \u1EDF th\xE2n c\u1EA7n, \u0111\u1EC3 thay ngay khi ch\u1ED1t b\u1EA3o v\u1EC7 b\u1ECB c\u1EAFt sau s\u1EF1 c\u1ED1."
+  _specs:
+  - _label: "S\u1ED1 l\u01B0\u1EE3ng"
+    _value: "1 ho\u1EB7c 2 (tu\u1EF3 lo\u1EA1i c\u1EA7n)"
+    _unit: "ch\u1ED1t"
+  - _label: "Ch\u1EE7ng lo\u1EA1i"
+    _value: "\u0110\xFAng lo\u1EA1i c\u1EA7n v\xE0 lo\u1EA1i t\xE0u bay"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Gi\xE1 th\xE9p nh\u1ECF b\xEAn h\xF4ng th\xE2n \u1ED1ng, g\u1EA7n \u0111\u1EA7u m\xF3c n\u1ED1i (nh\xE3n v\xE0ng)."
+  _usage: "L\u1EA5y ch\u1ED1t d\u1EF1 ph\xF2ng \u0111\xFAng ch\u1EE7ng lo\u1EA1i \u0111\u1EC3 thay ch\u1ED1t b\u1EA3o v\u1EC7 \u0111\xE3 \u0111\u1EE9t (xem ch\u1ED1t b\u1EA3o v\u1EC7); sau khi thay, b\u1ED5 sung l\u1EA1i ch\u1ED1t d\u1EF1 ph\xF2ng."
+  _inspection: "Ki\u1EC3m tra s\u1ED1 l\u01B0\u1EE3ng ch\u1ED1t d\u1EF1 ph\xF2ng (1 ho\u1EB7c 2 tu\u1EF3 lo\u1EA1i c\u1EA7n), \u0111\xFAng ch\u1EE7ng lo\u1EA1i ph\xF9 h\u1EE3p v\u1EDBi lo\u1EA1i t\xE0u bay k\xE9o/\u0111\u1EA9y, c\xF2n nguy\xEAn."
+  _safetyNote: "Kh\xF4ng thay ch\u1ED1t b\u1EA3o v\u1EC7 b\u1EB1ng bu-l\xF4ng ho\u1EB7c ch\u1ED1t kh\xF4ng \u0111\u01B0\u1EE3c ph\xEA chu\u1EA9n."
+  _source: "M-096 m\u1EE5c 12.6 (tr. 12-11) \u2014 v\u1ECB tr\xED (6) ch\u1ED1t an to\xE0n d\u1EF1 ph\xF2ng; v\u1ECB tr\xED gi\xE1 theo m\xF4 h\xECnh 3D"

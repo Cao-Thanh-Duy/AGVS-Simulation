@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Towbar_xy_lanh
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: xy_lanh
+  _code: CK-10
+  _title: "Xy lanh thu\u1EF7 l\u1EF1c & \u1ED1ng d\u1EA7u"
+  _category: "N\xE2ng h\u1EA1"
+  _summary: "Xy lanh thu\u1EF7 l\u1EF1c nh\u1EADn d\u1EA7u t\u1EEB b\u01A1m tay qua \u1ED1ng d\u1EA7u, \u0111\u1EA9y khung gi\xE1 \u0111\u1EE1 b\xE1nh xe \u0111\u1EC3 n\xE2ng/h\u1EA1 th\xE2n c\u1EA7n, \u0111i\u1EC1u ch\u1EC9nh \u0111\u1ED9 cao cho ph\xF9 h\u1EE3p c\xE0ng tr\u01B0\u1EDBc c\u1EE7a c\xE1c lo\u1EA1i A318\u2013A321."
+  _specs:
+  - _label: "D\u1EABn \u0111\u1ED9ng"
+    _value: "Thu\u1EF7 l\u1EF1c"
+    _unit: 
+  - _label: "T\xE1c \u0111\u1ED9ng l\xEAn"
+    _value: "Khung gi\xE1 \u0111\u1EE1 b\xE1nh xe"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Tr\xEAn th\xE2n \u1ED1ng gi\u1EEFa c\u1EA7n, c\u1EA7n piston n\u1ED1i v\xE0o \u0111\u1EC9nh khung b\xE1nh xe."
+  _usage: "Kh\xF4ng thao t\xE1c tr\u1EF1c ti\u1EBFp; xy lanh du\u1ED7i/thu theo thao t\xE1c b\u01A1m tay."
+  _inspection: "Quan s\xE1t r\xF2 r\u1EC9 d\u1EA7u \u1EDF \u0111\u1EA7u xy lanh v\xE0 c\xE1c \u0111\u1EA7u n\u1ED1i \u1ED1ng; \u1ED1ng d\u1EA7u kh\xF4ng n\u1EE9t, ph\u1ED3ng, c\u1ECD x\xE1t."
+  _safetyNote: "R\xF2 d\u1EA7u ho\u1EB7c kh\xF4ng gi\u1EEF \u0111\u01B0\u1EE3c cao \u0111\u1ED9 \u2192 kh\xF4ng d\xF9ng c\u1EA7n, b\xE1o b\u1EA3o d\u01B0\u1EE1ng."
+  _source: "M-096 m\u1EE5c 12.3.4, 12.6 \"Quan s\xE1t r\xF2 r\u1EC9 d\u1EA7u \u1EDF \u0111\u1EA7u xilanh\" (tr. 12-5, 12-10)"

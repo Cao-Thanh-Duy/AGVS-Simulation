@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F16D_thung_nhien_lieu
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: thung_nhien_lieu
+  _code: F16D-014
+  _title: "Th\xF9ng nhi\xEAn li\u1EC7u"
+  _category: "Nhi\xEAn li\u1EC7u"
+  _summary: "Th\xF9ng ch\u1EE9a d\u1EA7u diesel cho \u0111\u1ED9ng c\u01A1, \u0111\u1EE7 cho xe ho\u1EA1t \u0111\u1ED9ng li\xEAn t\u1EE5c kho\u1EA3ng 8 gi\u1EDD. Mi\u1EC7ng \u0111\u1ED5 c\xF3 n\u1EAFp v\xE0 nh\xE3n DIESEL \u1EDF h\xF4ng tr\xE1i th\xE2n xe."
+  _specs:
+  - _label: "Dung t\xEDch"
+    _value: 150
+    _unit: "l\xEDt"
+  - _label: "Nhi\xEAn li\u1EC7u"
+    _value: Diesel
+    _unit: 
+  - _label: "Th\u1EDDi gian ho\u1EA1t \u0111\u1ED9ng"
+    _value: "\u2248 8 gi\u1EDD li\xEAn t\u1EE5c"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "H\xF4ng tr\xE1i th\xE2n xe, ph\xEDa tr\xEAn t\u1EA5m \u0111\u1ED1i tr\u1ECDng, c\u1EA1nh nh\xE3n DIESEL."
+  _usage: "\u0110\u1ED5 \u0111\xFAng nhi\xEAn li\u1EC7u diesel qua n\u1EAFp c\xF3 nh\xE3n DIESEL, \u0111\xF3ng ch\u1EB7t n\u1EAFp sau khi \u0111\u1ED5. Theo d\xF5i m\u1EE9c nhi\xEAn li\u1EC7u tr\xEAn \u0111\u1ED3ng h\u1ED3 c\u1EE7a m\xE0n h\xECnh EDM."
+  _inspection: "Ki\u1EC3m tra m\u1EE9c nhi\xEAn li\u1EC7u khi nh\u1EADn ca v\xE0 tr\u01B0\u1EDBc khi di chuy\u1EC3n; n\u1EAFp \u0111\xF3ng k\xEDn, kh\xF4ng r\xF2 r\u1EC9 quanh n\u1EAFp v\xE0 th\xF9ng."
+  _safetyNote: "T\u1EAFt m\xE1y khi ti\u1EBFp nhi\xEAn li\u1EC7u, kh\xF4ng \u0111\u1EC3 l\u1EEDa g\u1EA7n; lau s\u1EA1ch nhi\xEAn li\u1EC7u tr\xE0n."
+  _source: "M-096 m\u1EE5c 2.3.2.10 (tr. 2-6); m\u1EE5c 7.1, 7.3"

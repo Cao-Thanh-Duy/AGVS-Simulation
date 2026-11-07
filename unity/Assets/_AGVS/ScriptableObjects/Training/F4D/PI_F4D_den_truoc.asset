@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_den_truoc
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: den_truoc
+  _code: F4D-016
+  _title: "\u0110\xE8n pha & xi-nhan tr\u01B0\u1EDBc"
+  _category: "\u0110\xE8n & t\xEDn hi\u1EC7u"
+  _summary: "Hai \u0111\xE8n tr\u01B0\u1EDBc (c\u1ED1t/pha, tr\u1EAFng) chi\u1EBFu s\xE1ng v\xF9ng l\xE1i; hai \u0111\xE8n xi-nhan cam tr\xEAn m\u1EB7t tr\u01B0\u1EDBc b\xE1o h\u01B0\u1EDBng r\u1EBD v\xE0 nh\xE1y khi b\u1EADt \u0111\xE8n kh\u1EA9n nguy."
+  _specs:
+  - _label: "\u0110\xE8n tr\u1EAFng"
+    _value: "K\xEDch th\u01B0\u1EDBc, c\u1ED1t, pha"
+    _unit: 
+  - _label: "\u0110\xE8n cam"
+    _value: "Xi-nhan, kh\u1EA9n nguy"
+    _unit: 
+  - _label: "C\xF4ng t\u1EAFc \u0111\xE8n pha"
+    _value: "V\u1ECB tr\xED 17"
+    _unit: 
+  - _label: "C\xF4ng t\u1EAFc kh\u1EA9n nguy"
+    _value: "V\u1ECB tr\xED 18"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Hai g\xF3c m\u1EB7t tr\u01B0\u1EDBc \u0111\u1EA7u xe: \u0111\xE8n pha th\u1EA5p tr\xEAn c\u1EA3n, xi-nhan ph\xEDa tr\xEAn."
+  _usage: "B\u1EADt \u0111\xE8n theo \u0111i\u1EC1u ki\u1EC7n \xE1nh s\xE1ng v\xE0 quy \u0111\u1ECBnh s\xE2n bay; b\xE1o r\u1EBD b\u1EB1ng c\u1EA7n xi-nhan tr\xEAn tr\u1EE5c l\xE1i."
+  _inspection: "Tr\u01B0\u1EDBc ca b\u1EADt l\u1EA7n l\u01B0\u1EE3t \u0111\xE8n chi\u1EBFu, xi-nhan, \u0111\xE8n nh\u1EADn bi\u1EBFt v\xE0 quan s\xE1t t\u1EEB ngo\xE0i: s\xE1ng \u0111\u1EC1u, chao \u0111\xE8n kh\xF4ng n\u1EE9t v\u1EE1."
+  _safetyNote: "\u0110\xE8n h\u1ECFng l\xE0m gi\u1EA3m kh\u1EA3 n\u0103ng nh\u1EADn bi\u1EBFt xe, nh\u1EA5t l\xE0 ban \u0111\xEAm. Tr\xE1nh b\u1EADt pha g\xE2y ch\xF3i ng\u01B0\u1EDDi/ph\u01B0\u01A1ng ti\u1EC7n kh\xE1c."
+  _source: "M-095 m\u1EE5c 2.3.2.6 (tr. 2-7); 2.4 (tr. 2-8 \u2013 2-10)"

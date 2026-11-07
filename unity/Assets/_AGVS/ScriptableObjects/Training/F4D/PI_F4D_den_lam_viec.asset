@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_den_lam_viec
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: den_lam_viec
+  _code: F4D-016
+  _title: "\u0110\xE8n l\xE0m vi\u1EC7c ph\xEDa sau"
+  _category: "\u0110\xE8n & t\xEDn hi\u1EC7u"
+  _summary: "\u0110\xE8n tr\u1EAFng tr\xEAn g\xF3c n\xF3c sau cabin chi\u1EBFu xu\u1ED1ng v\xF9ng m\xF3c k\xE9o sau v\xE0 \u0111o\xE0n mo\xF3c \u2014 gi\xFAp n\u1ED1i c\xE0ng k\xE9o khi thi\u1EBFu s\xE1ng."
+  _specs:
+  - _label: "M\xE0u"
+    _value: "Tr\u1EAFng"
+    _unit: 
+  - _label: "V\u1ECB tr\xED"
+    _value: "G\xF3c ph\u1EA3i n\xF3c sau cabin"
+    _unit: 
+  - _label: "C\xF4ng t\u1EAFc"
+    _value: "H\xE0ng c\xF4ng t\u1EAFc b\xEAn tr\xE1i t\xE1p-l\xF4"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "G\xF3c ph\u1EA3i ph\xEDa sau n\xF3c cabin."
+  _usage: "B\u1EADt khi n\u1ED1i/th\xE1o c\xE0ng k\xE9o ho\u1EB7c l\xE0m vi\u1EC7c ph\xEDa sau xe trong \u0111i\u1EC1u ki\u1EC7n thi\u1EBFu s\xE1ng; t\u1EAFt khi kh\xF4ng c\u1EA7n."
+  _inspection: "\u0110\xE8n s\xE1ng, k\xEDnh \u0111\xE8n s\u1EA1ch, kh\xF4ng n\u1EE9t."
+  _safetyNote: "Kh\xF4ng n\u1ED1i c\xE0ng k\xE9o khi kh\xF4ng nh\xECn r\xF5 ch\u1ED1t v\xE0 h\u1ECDng m\xF3c."
+  _source: "Theo m\xF4 h\xECnh 3D; M-095 m\u1EE5c 2.3.2.6 ch\u1EC9 n\xEAu chung \u0111\xE8n chi\u1EBFu s\xE1ng \u2014 gi\u1EA3ng vi\xEAn b\u1ED5 sung n\u1EBFu c\u1EA7n"

@@ -1,0 +1,6 @@
+{
+    "name": "AGVS.Scenarios",
+    "rootNamespace": "AGVS.Scenarios",
+    "references": ["AGVS.Core", "AGVS.Vehicles", "AGVS.Telemetry", "Unity.InputSystem", "Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime"],
+    "autoReferenced": true
+}

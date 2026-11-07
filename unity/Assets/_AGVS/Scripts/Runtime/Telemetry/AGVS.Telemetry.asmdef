@@ -1,0 +1,6 @@
+{
+    "name": "AGVS.Telemetry",
+    "rootNamespace": "AGVS.Telemetry",
+    "references": ["AGVS.Core"],
+    "autoReferenced": true
+}

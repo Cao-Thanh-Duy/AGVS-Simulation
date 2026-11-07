@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Towbar_bom_tay
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: bom_tay
+  _code: CK-09
+  _title: "C\u01A1 c\u1EA5u b\u01A1m tay n\xE2ng h\u1EA1"
+  _category: "N\xE2ng h\u1EA1"
+  _summary: "B\u01A1m thu\u1EF7 l\u1EF1c b\u1EB1ng tay (v\u1ECB tr\xED 3 trong M-096) \u0111i\u1EC1u ch\u1EC9nh \u0111\u1ED9 cao th\xE2n c\u1EA7n cho kh\u1EDBp chi\u1EC1u cao c\xE0ng tr\u01B0\u1EDBc t\u1EEBng lo\u1EA1i t\xE0u bay A318\u2013A321, ho\u1EB7c n\xE2ng v\xF2ng m\xF3c ngang ch\u1ED1t k\xE9o tr\xEAn xe. B\u01A1m \u0111\u1EA9y d\u1EA7u sang xy lanh \u0111\u1EC3 h\u1EA1 b\xE1nh (n\xE2ng m\u0169i c\u1EA7n) ho\u1EB7c thu b\xE1nh l\xEAn."
+  _specs:
+  - _label: "V\u1ECB tr\xED trong h\xECnh M-096"
+    _value: "(3) C\u01A1 c\u1EA5u b\u01A1m n\xE2ng h\u1EA1"
+    _unit: 
+  - _label: "Truy\u1EC1n \u0111\u1ED9ng"
+    _value: "Thu\u1EF7 l\u1EF1c, b\u01A1m tay"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Tr\xEAn th\xE2n \u1ED1ng, ph\xEDa sau xy lanh n\xE2ng h\u1EA1; tay b\u01A1m n\u1EB1m d\u1ECDc tr\xEAn xy lanh."
+  _usage: "B\u01A1m tay \u0111\u1EC3 h\u1EA1 b\xE1nh xe, n\xE2ng m\u0169i c\u1EA7n ngang v\u1ECB tr\xED l\u1EAFp; sau khi \u0111\xE3 l\u1EAFp c\u1EA7n v\xE0o xe k\xE9o \u0111\u1EA9y, b\u01A1m \u0111\u1EC3 thu b\xE1nh l\xEAn, \u0111\u1EA3m b\u1EA3o b\xE1nh kh\xF4ng ch\u1EA1m \u0111\u1EA5t."
+  _inspection: "B\u01A1m ho\u1EA1t \u0111\u1ED9ng, tay b\u01A1m kh\xF4ng cong; gi\u1EEF \u0111\u01B0\u1EE3c cao \u0111\u1ED9 (kh\xF4ng t\u1EF1 t\u1EE5t); m\u1EE9c d\u1EA7u thu\u1EF7 l\u1EF1c \u0111\u1EE7."
+  _safetyNote: "Tr\xE1nh \u0111\u1EC3 tay/ch\xE2n trong v\xF9ng k\u1EB9p khi n\xE2ng h\u1EA1. Ch\u1EC9 thu b\xE1nh khi c\u1EA7n \u0111\xE3 l\u1EAFp v\xE0o xe k\xE9o \u0111\u1EA9y."
+  _source: "M-096 m\u1EE5c 8.3.1 b), f), 8.3.2 a), 12.3.3 v\u1ECB tr\xED 3, 12.3.4, 12.6"

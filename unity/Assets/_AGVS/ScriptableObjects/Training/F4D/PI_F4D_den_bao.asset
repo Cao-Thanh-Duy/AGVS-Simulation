@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_den_bao
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: den_bao
+  _code: F4D-026
+  _title: "\u0110\xE8n b\xE1o \u0111\xE8n xe, xi-nhan & s\u1ED1"
+  _category: "\u0110\u1ED3ng h\u1ED3 & c\u1EA3nh b\xE1o"
+  _summary: "C\xE1c \u0111\xE8n xanh/lam cho bi\u1EBFt \u0111\xE8n k\xEDch th\u01B0\u1EDBc, \u0111\xE8n c\u1ED1t, \u0111\xE8n pha, xi-nhan \u0111ang b\u1EADt v\xE0 s\u1ED1 \u0111ang ch\u1ECDn (L, D, N, R)."
+  _specs:
+  - _label: 5
+    _value: "\u0110\xE8n k\xEDch th\u01B0\u1EDBc"
+    _unit: 
+  - _label: 6
+    _value: "\u0110\xE8n c\u1ED1t"
+    _unit: 
+  - _label: 7
+    _value: Xi-nhan
+    _unit: 
+  - _label: 8
+    _value: "S\u1ED1 t\u1EF1 \u0111\u1ED9ng"
+    _unit: 
+  - _label: 9
+    _value: "\u0110\xE8n pha"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "H\xE0ng tr\xEAn c\xF9ng c\u1EE7a c\u1EE5m \u0111\u1ED3ng h\u1ED3."
+  _usage: "X\xE1c nh\u1EADn \u0111\xE8n b\xE1o s\u1ED1 kh\u1EDBp v\u1ECB tr\xED c\u1EA7n s\u1ED1 tr\u01B0\u1EDBc khi nh\u1EA3 phanh; quan s\xE1t \u0111\xE8n b\xE1o khi b\u1EADt \u0111\xE8n xe, xi-nhan."
+  _inspection: "B\u1EADt l\u1EA7n l\u01B0\u1EE3t \u0111\xE8n xe, xi-nhan, ch\u1ECDn s\u1ED1: \u0111\xE8n b\xE1o t\u01B0\u01A1ng \u1EE9ng s\xE1ng, \u0111\xE8n ngo\xE0i c\u0169ng s\xE1ng."
+  _safetyNote: "\u0110\xE8n b\xE1o s\u1ED1 kh\xF4ng kh\u1EDBp c\u1EA7n s\u1ED1 \u2192 kh\xF4ng cho xe di chuy\u1EC3n. B\u1EA3ng b\xE1o s\xE1ng m\xE0 \u0111\xE8n ngo\xE0i kh\xF4ng s\xE1ng \u2192 b\xE1o l\u1ED7i."
+  _source: "M-095 m\u1EE5c 2.4 v\u1ECB tr\xED 5\u20139 (tr. 2-8 \u2013 2-9); \u0111\xE8n b\xE1o s\u1ED1 L th\xEAm theo t\u1EA5m s\u1ED1 c\u1EA7n s\u1ED1 (\u1EA3nh tr. 2-8 ch\u1EC9 in D N R)"

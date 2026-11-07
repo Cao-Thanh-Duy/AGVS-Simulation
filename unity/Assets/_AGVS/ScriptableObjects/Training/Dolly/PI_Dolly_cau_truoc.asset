@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Dolly_cau_truoc
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: cau_truoc
+  _code: DL-07
+  _title: "C\u1EA7u tr\u01B0\u1EDBc chuy\u1EC3n h\u01B0\u1EDBng"
+  _category: "B\xE1nh & chuy\u1EC3n h\u01B0\u1EDBng"
+  _summary: "C\u1EE5m c\u1EA7u tr\u01B0\u1EDBc mang hai b\xE1nh tr\u01B0\u1EDBc, quay quanh m\xE2m xoay d\u01B0\u1EDBi khung theo h\u01B0\u1EDBng c\xE0ng k\xE9o \u2014 quy\u1EBFt \u0111\u1ECBnh b\xE1n k\xEDnh quay v\xF2ng v\xE0 \u0111\u1ED9 d\u1EC5 di chuy\u1EC3n c\u1EE7a dolly. Dolly ch\u1EDF container \u0111\u01A1n nh\u1ECF th\u01B0\u1EDDng d\xF9ng ki\u1EC3u chuy\u1EC3n h\u01B0\u1EDBng tr\u1EE5c c\u1EA7u tr\u01B0\u1EDBc, g\xF3c quay t\u1EDBi 45\xB0."
+  _specs:
+  - _label: "Ki\u1EC3u (m\xF4 h\xECnh)"
+    _value: "Chuy\u1EC3n h\u01B0\u1EDBng tr\u1EE5c c\u1EA7u tr\u01B0\u1EDBc"
+    _unit: 
+  - _label: "G\xF3c quay t\u1ED1i \u0111a"
+    _value: 45
+    _unit: "\xB0"
+  _image: {fileID: 0}
+  _location: "D\u01B0\u1EDBi \u0111\u1EA7u dolly (ph\xEDa c\xE0ng k\xE9o); c\xE0ng ch\u1EEF A b\u1EAFt b\u1EA3n l\u1EC1 v\xE0o c\u1EA7u n\xE0y."
+  _usage: "Kh\xF4ng \u0111i\u1EC1u khi\u1EC3n tr\u1EF1c ti\u1EBFp; c\u1EA7u xoay theo c\xE0ng k\xE9o khi xe \u0111\u1EA7u k\xE9o v\xE0o cua."
+  _inspection: "M\xE2m xoay kh\xF4ng k\u1EB9t, kh\xF4ng r\u01A1; tr\u1EE5c v\xE0 b\u1EA1c kh\xF4ng m\xF2n."
+  _safetyNote: "V\xE0o cua g\u1EA5p l\xE0m dolly l\u1EADt ho\u1EB7c va ch\u1EA1m \u2014 gi\u1EEF t\u1ED1c \u0111\u1ED9 th\u1EA5p khi quay \u0111\u1EA7u."
+  _source: "M-095 PL2 m\u1EE5c 3b-i (tr. 9-9)"

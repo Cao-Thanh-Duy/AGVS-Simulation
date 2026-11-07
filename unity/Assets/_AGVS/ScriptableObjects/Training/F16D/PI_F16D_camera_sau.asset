@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F16D_camera_sau
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: camera_sau
+  _code: 
+  _title: "Camera & \u0111\xE8n sau"
+  _category: "T\u1EA7m nh\xECn"
+  _summary: "Camera g\u1EAFn \u1EDF \u0111u\xF4i xe gi\xFAp ng\u01B0\u1EDDi l\xE1i quan s\xE1t ph\xEDa sau khi l\xF9i ho\u1EB7c \u0111\u1EA9y t\xE0u bay; b\xEAn c\u1EA1nh c\xF3 \u0111\xE8n b\xE1o m\xE0u \u0111\u1ECF."
+  _specs:
+  - _label: "V\u1ECB tr\xED"
+    _value: "Gi\u1EEFa \u0111u\xF4i xe, tr\xEAn bi\u1EC3n s\u1ED1"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "\u0110u\xF4i xe, ph\xEDa tr\xEAn bi\u1EC3n s\u1ED1 sau."
+  _usage: "Xem h\xECnh \u1EA3nh camera tr\xEAn m\xE0n h\xECnh trong cabin khi l\xF9i; lu\xF4n k\u1EBFt h\u1EE3p quan s\xE1t g\u01B0\u01A1ng v\xE0 hi\u1EC7u l\u1EC7nh c\u1EE7a ng\u01B0\u1EDDi ch\u1EC9 huy."
+  _inspection: "\u1ED0ng k\xEDnh s\u1EA1ch, kh\xF4ng n\u1EE9t; h\xECnh \u1EA3nh r\xF5 tr\xEAn m\xE0n h\xECnh."
+  _safetyNote: "Camera ch\u1EC9 h\u1ED7 tr\u1EE3 \u2014 kh\xF4ng thay th\u1EBF ng\u01B0\u1EDDi ch\u1EC9 huy v\xE0 c\u1EA3nh gi\u1EDBi khi \u0111\u1EA9y l\xF9i t\xE0u bay."
+  _source: "Theo m\xF4 h\xECnh 3D; gi\xE1o tr\xECnh M-096 ch\u01B0a m\xF4 t\u1EA3 camera c\u1EE7a F16D \u2014 gi\u1EA3ng vi\xEAn b\u1ED5 sung n\u1EBFu c\u1EA7n"

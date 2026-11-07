@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F16D_man_hinh_spicer
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: man_hinh_spicer
+  _code: F16D-032
+  _title: "M\xE0n h\xECnh SPICER (h\u1ED9p s\u1ED1)"
+  _category: "M\xE0n h\xECnh"
+  _summary: "M\xE0n h\xECnh hi\u1EC3n th\u1ECB s\u1ED1 \u0111ang c\xE0i v\xE0 m\xE3 h\u01B0 h\u1ECFng c\u1EE7a h\u1ED9p s\u1ED1; c\xF9ng m\xE0n EATON cho bi\u1EBFt h\u01B0\u1EDBng di chuy\u1EC3n, s\u1ED1 \u0111\xE3 ch\u1ECDn v\xE0 phanh tay \u0111\xE3 c\xE0i."
+  _specs:
+  - _label: "Hi\u1EC3n th\u1ECB"
+    _value: "S\u1ED1 \u0111\xE3 ch\u1ECDn, m\xE3 l\u1ED7i h\u1ED9p s\u1ED1"
+    _unit: 
+  - _label: "\u0110\xE8n D / F"
+    _value: "B\xE1o tr\u1EA1ng th\xE1i"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "\u0110\u1EA7u c\u1EE5m b\u1EA3ng \u0111i\u1EC1u khi\u1EC3n b\xEAn ph\u1EA3i ng\u01B0\u1EDDi l\xE1i."
+  _usage: "Sau khi c\xE0i s\u1ED1, ki\u1EC3m tra m\xE0n h\xECnh hi\u1EC3n th\u1ECB \u0111\xFAng h\u01B0\u1EDBng v\xE0 s\u1ED1 tr\u01B0\u1EDBc khi nh\u1EA3 phanh."
+  _inspection: "B\u1EADt kh\xF3a \u0111i\u1EC7n: kh\xF4ng c\xF3 m\xE3 l\u1ED7i h\u1ED9p s\u1ED1."
+  _safetyNote: "C\xF3 m\xE3 l\u1ED7i h\u1ED9p s\u1ED1 \u2192 kh\xF4ng di chuy\u1EC3n, b\xE1o k\u1EF9 thu\u1EADt."
+  _source: "M-096 m\u1EE5c 2.4.2\u20132.4.3, 2.4.12 v\u1ECB tr\xED 7 (tr. 2-11 \u2013 2-12, 2-19)"

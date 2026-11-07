@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_dong_ho_nhiet_dau
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: dong_ho_nhiet_dau
+  _code: F4D-022
+  _title: "\u0110\u1ED3ng h\u1ED3 nhi\u1EC7t \u0111\u1ED9 d\u1EA7u h\u1ED9p s\u1ED1"
+  _category: "\u0110\u1ED3ng h\u1ED3 & c\u1EA3nh b\xE1o"
+  _summary: "\u0110\u1ED3ng h\u1ED3 kim (v\u1ECB tr\xED 1) cho ng\u01B0\u1EDDi l\xE1i theo d\xF5i nhi\u1EC7t \u0111\u1ED9 d\u1EA7u truy\u1EC1n \u0111\u1ED9ng c\u1EE7a h\u1ED9p s\u1ED1 OKAMURA."
+  _specs:
+  - _label: "V\u1ECB tr\xED"
+    _value: 1
+    _unit: 
+  - _label: Thang
+    _value: "40\u2013120"
+    _unit: "\xB0C"
+  _image: {fileID: 0}
+  _location: "B\xEAn tr\xE1i c\u1EE5m \u0111\u1ED3ng h\u1ED3."
+  _usage: "Quan s\xE1t khi xe v\u1EADn h\xE0nh, \u0111\u1EB7c bi\u1EC7t khi k\xE9o t\u1EA3i n\u1EB7ng; so v\u1EDBi ho\u1EA1t \u0111\u1ED9ng v\xE0o s\u1ED1 v\xE0 c\xE1c c\u1EA3nh b\xE1o kh\xE1c."
+  _inspection: "\u0110\u1ED3ng h\u1ED3 hi\u1EC3n th\u1ECB sau khi b\u1EADt \u0111i\u1EC7n."
+  _safetyNote: "Nhi\u1EC7t \u0111\u1ED9 t\u0103ng b\u1EA5t th\u01B0\u1EDDng \u2192 d\u1EEBng v\xE0 b\xE1o k\u1EF9 thu\u1EADt (gi\xE1o tr\xECnh kh\xF4ng cho ng\u01B0\u1EE1ng nhi\u1EC7t)."
+  _source: "M-095 m\u1EE5c 2.4 v\u1ECB tr\xED 1 (tr. 2-8)"

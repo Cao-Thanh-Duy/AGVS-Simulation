@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_man_hinh
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: man_hinh
+  _code: F4D-036
+  _title: "M\xE0n h\xECnh th\xF4ng s\u1ED1 ho\u1EA1t \u0111\u1ED9ng"
+  _category: "\u0110\u1ED3ng h\u1ED3 & c\u1EA3nh b\xE1o"
+  _summary: "M\xE0n h\xECnh LCD nh\u1ECF (v\u1ECB tr\xED 15) gi\u1EEFa c\u1EE5m \u0111\u1ED3ng h\u1ED3, hi\u1EC3n th\u1ECB th\xF4ng s\u1ED1 xe khi ho\u1EA1t \u0111\u1ED9ng."
+  _specs:
+  - _label: "V\u1ECB tr\xED"
+    _value: 15
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Ch\xEDnh gi\u1EEFa c\u1EE5m \u0111\u1ED3ng h\u1ED3, gi\u1EEFa hai \u0111\u1ED3ng h\u1ED3 kim."
+  _usage: "B\u1EADt \u0111i\u1EC7n, \u0111\u1ECDc th\xF4ng s\u1ED1/c\u1EA3nh b\xE1o r\u1ED3i theo d\xF5i khi xe ch\u1EA1y."
+  _inspection: "M\xE0n h\xECnh s\xE1ng, n\u1ED9i dung \u0111\u1ECDc \u0111\u01B0\u1EE3c."
+  _safetyNote: "Gi\xE1o tr\xECnh kh\xF4ng li\u1EC7t k\xEA m\u1ECDi tr\u01B0\u1EDDng d\u1EEF li\u1EC7u c\u1EE7a m\xE0n h\xECnh \u2014 kh\xF4ng t\u1EF1 suy ra ch\u1EC9 s\u1ED1 hay m\xE3 l\u1ED7i."
+  _source: "M-095 m\u1EE5c 2.4 v\u1ECB tr\xED 15 (tr. 2-9)"

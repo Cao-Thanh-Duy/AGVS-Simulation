@@ -1,0 +1,29 @@
+{
+    "name": "AGVS.Tests.EditMode",
+    "rootNamespace": "AGVS.Tests",
+    "references": [
+        "AGVS.Core",
+        "AGVS.Networking",
+        "AGVS.Telemetry",
+        "AGVS.Training",
+        "PrimeTween.Runtime",
+        "AGVS.Vehicles",
+        "AGVS.Scenarios",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "AGVS.UI",
+        "UnityEngine.UI",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ]
+}

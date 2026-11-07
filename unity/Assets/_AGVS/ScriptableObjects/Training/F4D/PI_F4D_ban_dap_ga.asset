@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_ban_dap_ga
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: ban_dap_ga
+  _code: F4D-019
+  _title: "B\xE0n \u0111\u1EA1p ga"
+  _category: "\u0110i\u1EC1u khi\u1EC3n"
+  _summary: "B\xE0n \u0111\u1EA1p d\u01B0\u1EDBi ch\xE2n ph\u1EA3i \u0111i\u1EC1u ch\u1EC9nh t\u1ED1c \u0111\u1ED9 \u0111\u1ED9ng c\u01A1 v\xE0 l\u1EF1c k\xE9o \u1EDF b\xE1nh sau."
+  _specs:
+  - _label: "Ch\xE2n \u0111i\u1EC1u khi\u1EC3n"
+    _value: "Ch\xE2n ph\u1EA3i"
+    _unit: 
+  - _label: "T\u1ED1c \u0111\u1ED9 t\u1ED1i \u0111a"
+    _value: 27
+    _unit: km/h
+  _image: {fileID: 0}
+  _location: "S\xE0n cabin, b\xEAn ph\u1EA3i b\xE0n \u0111\u1EA1p phanh."
+  _usage: "Sau khi ch\u1ECDn s\u1ED1 v\xE0 nh\u1EA3 phanh, t\u0103ng ga t\u1EEBng b\u01B0\u1EDBc \u0111\u1EC3 tr\xE1nh gi\u1EADt \u0111o\xE0n mo\xF3c. Ch\u1EC9 d\xF9ng m\u1ED9t ch\xE2n ph\u1EA3i cho ga ho\u1EB7c phanh."
+  _inspection: "B\xE0n \u0111\u1EA1p t\u1EF1 h\u1ED3i, kh\xF4ng k\u1EB9t."
+  _safetyNote: "Kh\xF4ng t\u0103ng ga \u0111\u1ED9t ng\u1ED9t khi k\xE9o \u0111o\xE0n mo\xF3c."
+  _source: "M-095 m\u1EE5c 3.2\u20133.3 (tr. 3-2). H\xE0nh tr\xECnh b\xE0n \u0111\u1EA1p, v\xF2ng tua trong \"Xem ho\u1EA1t \u0111\u1ED9ng\" l\xE0 gi\xE1 tr\u1ECB minh ho\u1EA1"
