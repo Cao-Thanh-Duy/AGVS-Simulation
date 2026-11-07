@@ -1,0 +1,878 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e45b5dffe53605942a14bf918f148fcc, type: 3}
+  m_Name: AL_TSN_T1
+  m_EditorClassIdentifier: AGVS.Scenarios::AGVS.Scenarios.Apron.ApronLayout
+  layoutVersion: 5
+  displayName: "S\xE2n \u0111\u1ED7 TSN \u2013 nh\xE0 ga qu\u1ED1c n\u1ED9i T1"
+  notes: "V\u1EBD l\u1EA1i 02/11/2026 theo OpenStreetMap, xem AGVS_Material/Map_TSN/T1_DoiChieu_ThucTe.md. T\u1ED1c \u0111\u1ED9: \u0111\u01B0\u1EDDng c\xF4ng v\u1EE5 s\xE1t T1 20 km/h (M-095 tr. 5-8: 20\u201325), ERA 5 km/h, b\xE3i GSE 10 km/h (prototype), khu h\xE0nh l\xFD 5 km/h. \u0110i\u1EC3m ch\u1EDD 7,5 m tr\u01B0\u1EDBc m\u0169i (M-096 \xA78.2.2). Ch\u01B0a \u0111\u1ED1i chi\u1EBFu AIP AD 2 VVTS."
+  aircraft:
+  - code: A320
+    length: 37.57
+    wingspan: 35.8
+    height: 11.76
+    noseGearFromNose: 5.07
+    eraMargin: 3
+  stands:
+  - id: 17
+    nose: {x: 65, y: 300}
+    headingDeg: 0
+    contact: 1
+    aircraft: A320
+    occupied: 1
+  - id: 18
+    nose: {x: 153, y: 300}
+    headingDeg: 0
+    contact: 1
+    aircraft: A320
+    occupied: 1
+  - id: 19
+    nose: {x: 217, y: 300}
+    headingDeg: 0
+    contact: 1
+    aircraft: A320
+    occupied: 1
+  - id: 20
+    nose: {x: 294, y: 300}
+    headingDeg: 0
+    contact: 1
+    aircraft: A320
+    occupied: 0
+  - id: 21
+    nose: {x: 370, y: 300}
+    headingDeg: 0
+    contact: 1
+    aircraft: A320
+    occupied: 1
+  - id: 22
+    nose: {x: 442, y: 300}
+    headingDeg: 0
+    contact: 1
+    aircraft: A320
+    occupied: 1
+  - id: 23
+    nose: {x: 517, y: 300}
+    headingDeg: 0
+    contact: 0
+    aircraft: A320
+    occupied: 1
+  - id: 24
+    nose: {x: 562, y: 300}
+    headingDeg: 0
+    contact: 0
+    aircraft: A320
+    occupied: 1
+  - id: 29
+    nose: {x: 150, y: 100}
+    headingDeg: 180
+    contact: 0
+    aircraft: A320
+    occupied: 1
+  - id: 30
+    nose: {x: 222, y: 100}
+    headingDeg: 180
+    contact: 0
+    aircraft: A320
+    occupied: 0
+  - id: 31
+    nose: {x: 294, y: 100}
+    headingDeg: 180
+    contact: 0
+    aircraft: A320
+    occupied: 1
+  - id: 32
+    nose: {x: 366, y: 100}
+    headingDeg: 180
+    contact: 0
+    aircraft: A320
+    occupied: 0
+  roads:
+  - id: SVC-1
+    kind: 0
+    points:
+    - {x: -35, y: 235}
+    - {x: 632, y: 235}
+    width: 12
+    lanes: 2
+    speedLimitKmh: 20
+    vehicles: 3
+  - id: SVC-C1
+    kind: 1
+    points:
+    - {x: 45, y: 235}
+    - {x: 45, y: 155}
+    width: 10
+    lanes: 2
+    speedLimitKmh: 20
+    vehicles: 3
+  - id: SVC-2
+    kind: 0
+    points:
+    - {x: 632, y: 235}
+    - {x: 632, y: 290}
+    width: 10
+    lanes: 2
+    speedLimitKmh: 20
+    vehicles: 3
+  - id: SVC-3
+    kind: 0
+    points:
+    - {x: -25, y: 235}
+    - {x: -25, y: 322}
+    - {x: 592, y: 322}
+    - {x: 592, y: 235}
+    width: 8
+    lanes: 2
+    speedLimitKmh: 20
+    vehicles: 3
+  - id: TL-A
+    kind: 2
+    points:
+    - {x: -60, y: 180}
+    - {x: 690, y: 180}
+    width: 23
+    lanes: 1
+    speedLimitKmh: 0
+    vehicles: 0
+  - id: TWY-P
+    kind: 3
+    points:
+    - {x: -400, y: 40}
+    - {x: 900, y: 40}
+    width: 23
+    lanes: 1
+    speedLimitKmh: 0
+    vehicles: 0
+  - id: TWY-L1
+    kind: 3
+    points:
+    - {x: 660, y: 180}
+    - {x: 700, y: 40}
+    width: 23
+    lanes: 1
+    speedLimitKmh: 0
+    vehicles: 0
+  - id: TWY-L2
+    kind: 3
+    points:
+    - {x: 300, y: 40}
+    - {x: 300, y: -320}
+    width: 23
+    lanes: 1
+    speedLimitKmh: 0
+    vehicles: 0
+  - id: RWY-25L
+    kind: 4
+    points:
+    - {x: -1200, y: -320}
+    - {x: 1850, y: -320}
+    width: 45
+    lanes: 1
+    speedLimitKmh: 0
+    vehicles: 0
+  areas:
+  - id: APRON-T1
+    kind: 0
+    polygon:
+    - {x: -40, y: 161}
+    - {x: -40, y: 330}
+    - {x: 645, y: 330}
+    - {x: 645, y: 161}
+    speedLimitKmh: 5
+    vehicles: 3
+  - id: APRON-R2
+    kind: 0
+    polygon:
+    - {x: 120, y: 52}
+    - {x: 120, y: 161}
+    - {x: 420, y: 161}
+    - {x: 420, y: 52}
+    speedLimitKmh: 5
+    vehicles: 3
+  - id: GSE-1
+    kind: 1
+    polygon:
+    - {x: -5, y: 95}
+    - {x: -5, y: 155}
+    - {x: 115, y: 155}
+    - {x: 115, y: 95}
+    speedLimitKmh: 10
+    vehicles: 3
+  - id: BAG-1
+    kind: 2
+    polygon:
+    - {x: 600, y: 290}
+    - {x: 600, y: 330}
+    - {x: 665, y: 330}
+    - {x: 665, y: 290}
+    speedLimitKmh: 5
+    vehicles: 1
+  crossings:
+  - id: X1
+    center: {x: 45, y: 180}
+    headingDeg: 180
+    stopOffset: 17
+    width: 10
+  points:
+  - id: SP-GSE-01
+    kind: 0
+    position: {x: 3.25, y: 101}
+    headingDeg: 0
+  - id: SP-GSE-02
+    kind: 0
+    position: {x: 7.75, y: 101}
+    headingDeg: 0
+  - id: SP-GSE-03
+    kind: 0
+    position: {x: 12.25, y: 101}
+    headingDeg: 0
+  - id: SP-GSE-04
+    kind: 0
+    position: {x: 16.75, y: 101}
+    headingDeg: 0
+  - id: SP-SVC-W
+    kind: 0
+    position: {x: 0, y: 232}
+    headingDeg: 90
+  - id: STOP-BAG-1
+    kind: 2
+    position: {x: 622, y: 300}
+    headingDeg: 0
+  routes:
+  - id: RT-SVC-OUT
+    description: "B\xE3i GSE \u2192 qua ch\u1ED7 c\u1EAFt X1 \u2192 \u0111\u01B0\u1EDDng c\xF4ng v\u1EE5 \u2192 khu h\xE0nh l\xFD"
+    points:
+    - {x: 45, y: 150}
+    - {x: 45, y: 232}
+    - {x: 622, y: 232}
+    - {x: 629, y: 290}
+    corridorWidth: 10
+  - id: RT-SVC-IN
+    description: "Khu h\xE0nh l\xFD \u2192 \u0111\u01B0\u1EDDng c\xF4ng v\u1EE5 \u2192 qua X1 \u2192 b\xE3i GSE"
+    points:
+    - {x: 635, y: 290}
+    - {x: 626, y: 238}
+    - {x: 48, y: 238}
+    - {x: 48, y: 150}
+    corridorWidth: 10
+  - id: RT-HEAD
+    description: "\u0110\u01B0\u1EDDng c\xF4ng v\u1EE5 s\xE1t nh\xE0 ga, \u0111i d\u01B0\u1EDBi \u1ED1ng l\u1ED3ng"
+    points:
+    - {x: -27, y: 243}
+    - {x: -27, y: 320}
+    - {x: 590, y: 320}
+    - {x: 590, y: 243}
+    corridorWidth: 8
+  - id: PB-01
+    description: "\u0110\u1EA9y A320 \u1EDF stand 20 l\xF9i ra \u0111\u01B0\u1EDDng l\u0103n TL-A, m\u0169i quay v\u1EC1 ph\xEDa \u0111\xF4ng"
+    points:
+    - {x: 294, y: 294.93}
+    - {x: 294, y: 250}
+    - {x: 300, y: 191}
+    - {x: 324, y: 181}
+    - {x: 364, y: 180}
+    corridorWidth: 4
+  autoMarkings: 1
+  speedTextSpacing: 150
+  parkingRows:
+  - id: GSE-A
+    origin: {x: 1, y: 96}
+    headingDeg: 0
+    count: 10
+    bay: {x: 4.5, y: 10}
+    firstNumber: 1
+  - id: GSE-B
+    origin: {x: 60, y: 96}
+    headingDeg: 0
+    count: 6
+    bay: {x: 5, y: 14}
+    firstNumber: 11
+  markings: []
+  paintTexts: []
+  signs:
+  - id: SPD20-E-20
+    kind: 0
+    value: 20
+    position: {x: 20, y: 227.4}
+    headingDeg: 90
+    size: 0
+    wallHeight: 0
+  - id: SPD20-E-170
+    kind: 0
+    value: 20
+    position: {x: 170, y: 227.4}
+    headingDeg: 90
+    size: 0
+    wallHeight: 0
+  - id: SPD20-E-330
+    kind: 0
+    value: 20
+    position: {x: 330, y: 227.4}
+    headingDeg: 90
+    size: 0
+    wallHeight: 0
+  - id: SPD20-E-480
+    kind: 0
+    value: 20
+    position: {x: 480, y: 227.4}
+    headingDeg: 90
+    size: 0
+    wallHeight: 0
+  - id: SPD20-W-102
+    kind: 0
+    value: 20
+    position: {x: 102, y: 242.6}
+    headingDeg: 270
+    size: 0
+    wallHeight: 0
+  - id: SPD20-W-237
+    kind: 0
+    value: 20
+    position: {x: 237, y: 242.6}
+    headingDeg: 270
+    size: 0
+    wallHeight: 0
+  - id: SPD20-W-372
+    kind: 0
+    value: 20
+    position: {x: 372, y: 242.6}
+    headingDeg: 270
+    size: 0
+    wallHeight: 0
+  - id: SPD20-W-520
+    kind: 0
+    value: 20
+    position: {x: 520, y: 242.6}
+    headingDeg: 270
+    size: 0
+    wallHeight: 0
+  - id: SPD25-F16D
+    kind: 0
+    value: 25
+    position: {x: -8, y: 227.4}
+    headingDeg: 90
+    size: 0
+    wallHeight: 0
+  - id: SPD10-GSE
+    kind: 0
+    value: 10
+    position: {x: 38.5, y: 159}
+    headingDeg: 180
+    size: 0
+    wallHeight: 0
+  - id: SPD5-BAG
+    kind: 0
+    value: 5
+    position: {x: 638.5, y: 275}
+    headingDeg: 0
+    size: 0
+    wallHeight: 0
+  - id: STOP-X1-S
+    kind: 1
+    value: 
+    position: {x: 52.5, y: 161.5}
+    headingDeg: 0
+    size: 0
+    wallHeight: 0
+  - id: GIVE-X1-S
+    kind: 2
+    value: 
+    position: {x: 52.5, y: 157.5}
+    headingDeg: 0
+    size: 0
+    wallHeight: 0
+  - id: STOP-X1-N
+    kind: 1
+    value: 
+    position: {x: 37.5, y: 198.5}
+    headingDeg: 180
+    size: 0
+    wallHeight: 0
+  - id: GIVE-X1-N
+    kind: 2
+    value: 
+    position: {x: 37.5, y: 202.5}
+    headingDeg: 180
+    size: 0
+    wallHeight: 0
+  - id: STAND-17
+    kind: 10
+    value: 17
+    position: {x: 65, y: 242.6}
+    headingDeg: 0
+    size: 0
+    wallHeight: 0
+  - id: STAND-17-W
+    kind: 10
+    value: 17
+    position: {x: 65, y: 329.9}
+    headingDeg: 0
+    size: 0
+    wallHeight: 6.5
+  - id: STAND-18
+    kind: 10
+    value: 18
+    position: {x: 153, y: 242.6}
+    headingDeg: 0
+    size: 0
+    wallHeight: 0
+  - id: STAND-18-W
+    kind: 10
+    value: 18
+    position: {x: 153, y: 329.9}
+    headingDeg: 0
+    size: 0
+    wallHeight: 6.5
+  - id: STAND-19
+    kind: 10
+    value: 19
+    position: {x: 217, y: 242.6}
+    headingDeg: 0
+    size: 0
+    wallHeight: 0
+  - id: STAND-19-W
+    kind: 10
+    value: 19
+    position: {x: 217, y: 329.9}
+    headingDeg: 0
+    size: 0
+    wallHeight: 6.5
+  - id: STAND-20
+    kind: 10
+    value: 20
+    position: {x: 294, y: 242.6}
+    headingDeg: 0
+    size: 0
+    wallHeight: 0
+  - id: STAND-20-W
+    kind: 10
+    value: 20
+    position: {x: 294, y: 329.9}
+    headingDeg: 0
+    size: 0
+    wallHeight: 6.5
+  - id: STAND-21
+    kind: 10
+    value: 21
+    position: {x: 370, y: 242.6}
+    headingDeg: 0
+    size: 0
+    wallHeight: 0
+  - id: STAND-21-W
+    kind: 10
+    value: 21
+    position: {x: 370, y: 329.9}
+    headingDeg: 0
+    size: 0
+    wallHeight: 6.5
+  - id: STAND-22
+    kind: 10
+    value: 22
+    position: {x: 442, y: 242.6}
+    headingDeg: 0
+    size: 0
+    wallHeight: 0
+  - id: STAND-22-W
+    kind: 10
+    value: 22
+    position: {x: 442, y: 329.9}
+    headingDeg: 0
+    size: 0
+    wallHeight: 6.5
+  - id: STAND-23
+    kind: 10
+    value: 23
+    position: {x: 517, y: 242.6}
+    headingDeg: 0
+    size: 0
+    wallHeight: 0
+  - id: STAND-23-N
+    kind: 10
+    value: 23
+    position: {x: 523, y: 308}
+    headingDeg: 180
+    size: 0
+    wallHeight: 0
+  - id: STAND-24
+    kind: 10
+    value: 24
+    position: {x: 562, y: 242.6}
+    headingDeg: 0
+    size: 0
+    wallHeight: 0
+  - id: STAND-24-N
+    kind: 10
+    value: 24
+    position: {x: 568, y: 308}
+    headingDeg: 180
+    size: 0
+    wallHeight: 0
+  - id: STAND-29
+    kind: 10
+    value: 29
+    position: {x: 150, y: 158}
+    headingDeg: 180
+    size: 0
+    wallHeight: 0
+  - id: STAND-29-N
+    kind: 10
+    value: 29
+    position: {x: 156, y: 92}
+    headingDeg: 0
+    size: 0
+    wallHeight: 0
+  - id: STAND-30
+    kind: 10
+    value: 30
+    position: {x: 222, y: 158}
+    headingDeg: 180
+    size: 0
+    wallHeight: 0
+  - id: STAND-30-N
+    kind: 10
+    value: 30
+    position: {x: 228, y: 92}
+    headingDeg: 0
+    size: 0
+    wallHeight: 0
+  - id: STAND-31
+    kind: 10
+    value: 31
+    position: {x: 294, y: 158}
+    headingDeg: 180
+    size: 0
+    wallHeight: 0
+  - id: STAND-31-N
+    kind: 10
+    value: 31
+    position: {x: 300, y: 92}
+    headingDeg: 0
+    size: 0
+    wallHeight: 0
+  - id: STAND-32
+    kind: 10
+    value: 32
+    position: {x: 366, y: 158}
+    headingDeg: 180
+    size: 0
+    wallHeight: 0
+  - id: STAND-32-N
+    kind: 10
+    value: 32
+    position: {x: 372, y: 92}
+    headingDeg: 0
+    size: 0
+    wallHeight: 0
+  - id: HEIGHT-W
+    kind: 11
+    value: 4.5
+    position: {x: -12, y: 316.4}
+    headingDeg: 90
+    size: 0
+    wallHeight: 0
+  - id: HEIGHT-E
+    kind: 11
+    value: 4.5
+    position: {x: 575, y: 327.6}
+    headingDeg: 270
+    size: 0
+    wallHeight: 0
+  - id: SPD20-HW
+    kind: 0
+    value: 20
+    position: {x: 3, y: 316.4}
+    headingDeg: 90
+    size: 0
+    wallHeight: 0
+  - id: SPD20-HE
+    kind: 0
+    value: 20
+    position: {x: 560, y: 327.6}
+    headingDeg: 270
+    size: 0
+    wallHeight: 0
+  - id: JET-18
+    kind: 6
+    value: 
+    position: {x: 185, y: 242.6}
+    headingDeg: 270
+    size: 0
+    wallHeight: 0
+  - id: JET-19
+    kind: 6
+    value: 
+    position: {x: 255, y: 242.6}
+    headingDeg: 270
+    size: 0
+    wallHeight: 0
+  - id: RESTR-TL
+    kind: 4
+    value: 
+    position: {x: 59, y: 193}
+    headingDeg: 0
+    size: 0
+    wallHeight: 0
+  - id: RESTR-TWY
+    kind: 4
+    value: 
+    position: {x: 200, y: 53.5}
+    headingDeg: 180
+    size: 0
+    wallHeight: 0
+  - id: SAFE-GSE-1
+    kind: 5
+    value: 
+    position: {x: 15, y: 157}
+    headingDeg: 180
+    size: 0
+    wallHeight: 0
+  - id: SAFE-GSE-2
+    kind: 5
+    value: 
+    position: {x: 95, y: 157}
+    headingDeg: 180
+    size: 0
+    wallHeight: 0
+  - id: NOENT-RWY
+    kind: 3
+    value: 
+    position: {x: 313.5, y: 53.5}
+    headingDeg: 180
+    size: 0
+    wallHeight: 0
+  - id: DIR-GSE
+    kind: 7
+    value: 
+    position: {x: 33, y: 227.4}
+    headingDeg: 90
+    size: 0
+    wallHeight: 0
+  - id: DIR-BAG
+    kind: 8
+    value: 
+    position: {x: 575, y: 227.4}
+    headingDeg: 90
+    size: 0
+    wallHeight: 0
+  - id: DIR-EXIT
+    kind: 9
+    value: 
+    position: {x: 15, y: 242.6}
+    headingDeg: 270
+    size: 0
+    wallHeight: 0
+  props:
+  - id: CONE-X1-S
+    kind: 0
+    position: {x: 41, y: 162}
+    headingDeg: 90
+    count: 3
+    spacing: 4
+  - id: CONE-X1-N
+    kind: 0
+    position: {x: 41, y: 198}
+    headingDeg: 90
+    count: 3
+    spacing: 4
+  - id: BAR-GSE-W
+    kind: 4
+    position: {x: -3, y: 156.5}
+    headingDeg: 90
+    count: 12
+    spacing: 3.7
+  - id: BAR-GSE-E
+    kind: 4
+    position: {x: 53, y: 156.5}
+    headingDeg: 90
+    count: 16
+    spacing: 3.7
+  - id: CONE-BAG
+    kind: 2
+    position: {x: 616, y: 292}
+    headingDeg: 90
+    count: 2
+    spacing: 8
+  - id: PAL-BAG
+    kind: 7
+    position: {x: 645, y: 300}
+    headingDeg: 0
+    count: 4
+    spacing: 1.6
+  - id: CONE-TL
+    kind: 1
+    position: {x: 105, y: 193}
+    headingDeg: 90
+    count: 6
+    spacing: 12
+  serviceVehicles:
+  - id: F4D-1
+    kind: 6
+    position: {x: 25.75, y: 101}
+    headingDeg: 0
+  - id: F4D-2
+    kind: 6
+    position: {x: 30.25, y: 101}
+    headingDeg: 0
+  - id: GPU-1
+    kind: 3
+    position: {x: 34.75, y: 101}
+    headingDeg: 0
+  - id: GPU-2
+    kind: 3
+    position: {x: 39.25, y: 101}
+    headingDeg: 0
+  - id: GPU-3
+    kind: 3
+    position: {x: 43.75, y: 101}
+    headingDeg: 0
+  - id: FUEL-1
+    kind: 4
+    position: {x: 62.5, y: 103}
+    headingDeg: 0
+  - id: STAIRS-1
+    kind: 0
+    position: {x: 67.5, y: 103}
+    headingDeg: 0
+  - id: ULD-1
+    kind: 2
+    position: {x: 72.5, y: 103}
+    headingDeg: 0
+  - id: BELT-1
+    kind: 1
+    position: {x: 77.5, y: 103}
+    headingDeg: 0
+  - id: DOLLY-1
+    kind: 7
+    position: {x: 82.5, y: 98.5}
+    headingDeg: 0
+  - id: DOLLY-2
+    kind: 7
+    position: {x: 82.5, y: 102.1}
+    headingDeg: 0
+  - id: DOLLY-3
+    kind: 7
+    position: {x: 82.5, y: 105.7}
+    headingDeg: 0
+  - id: TOW-1
+    kind: 8
+    position: {x: 87.5, y: 103}
+    headingDeg: 0
+  - id: GPU-S17
+    kind: 3
+    position: {x: 68.5, y: 295.5}
+    headingDeg: 270
+  - id: BELT-S17
+    kind: 1
+    position: {x: 70.5, y: 278}
+    headingDeg: 270
+  - id: FUEL-S17
+    kind: 4
+    position: {x: 73, y: 283}
+    headingDeg: 0
+  - id: GPU-S18
+    kind: 3
+    position: {x: 156.5, y: 295.5}
+    headingDeg: 270
+  - id: BELT-S18
+    kind: 1
+    position: {x: 158.5, y: 278}
+    headingDeg: 270
+  - id: FUEL-S18
+    kind: 4
+    position: {x: 161, y: 283}
+    headingDeg: 0
+  - id: GPU-S19
+    kind: 3
+    position: {x: 220.5, y: 295.5}
+    headingDeg: 270
+  - id: BELT-S19
+    kind: 1
+    position: {x: 222.5, y: 278}
+    headingDeg: 270
+  - id: FUEL-S19
+    kind: 4
+    position: {x: 225, y: 283}
+    headingDeg: 0
+  - id: GPU-S21
+    kind: 3
+    position: {x: 373.5, y: 295.5}
+    headingDeg: 270
+  - id: BELT-S21
+    kind: 1
+    position: {x: 375.5, y: 278}
+    headingDeg: 270
+  - id: FUEL-S21
+    kind: 4
+    position: {x: 378, y: 283}
+    headingDeg: 0
+  - id: GPU-S22
+    kind: 3
+    position: {x: 445.5, y: 295.5}
+    headingDeg: 270
+  - id: BELT-S22
+    kind: 1
+    position: {x: 447.5, y: 278}
+    headingDeg: 270
+  - id: FUEL-S22
+    kind: 4
+    position: {x: 450, y: 283}
+    headingDeg: 0
+  - id: GPU-S23
+    kind: 3
+    position: {x: 520.5, y: 295.5}
+    headingDeg: 270
+  - id: BELT-S23
+    kind: 1
+    position: {x: 522.5, y: 278}
+    headingDeg: 270
+  - id: STAIRS-S23
+    kind: 0
+    position: {x: 511.8, y: 290.5}
+    headingDeg: 90
+  - id: ULD-S23
+    kind: 2
+    position: {x: 511.2, y: 278}
+    headingDeg: 90
+  - id: GPU-S24
+    kind: 3
+    position: {x: 565.5, y: 295.5}
+    headingDeg: 270
+  - id: BELT-S24
+    kind: 1
+    position: {x: 567.5, y: 278}
+    headingDeg: 270
+  - id: STAIRS-S24
+    kind: 0
+    position: {x: 556.8, y: 290.5}
+    headingDeg: 90
+  - id: ULD-S24
+    kind: 2
+    position: {x: 556.2, y: 278}
+    headingDeg: 90
+  - id: BUS-1
+    kind: 5
+    position: {x: 650, y: 312}
+    headingDeg: 90
+  - id: BUS-2
+    kind: 5
+    position: {x: 540, y: 245}
+    headingDeg: 90
+  - id: BELT-BAG
+    kind: 1
+    position: {x: 620, y: 318}
+    headingDeg: 90
+  autoDetails: 1
+  detailSeed: 7
+  waitPointDistance: 7.5
+  eraSpeedKmh: 5
+  terminalFrontZ: 330
+  groundSize: {x: 3000, y: 2000}

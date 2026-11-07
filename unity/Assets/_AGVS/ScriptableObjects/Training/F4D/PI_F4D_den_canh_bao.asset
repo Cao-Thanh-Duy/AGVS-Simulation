@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_den_canh_bao
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: den_canh_bao
+  _code: F4D-023
+  _title: "\u0110\xE8n c\u1EA3nh b\xE1o"
+  _category: "\u0110\u1ED3ng h\u1ED3 & c\u1EA3nh b\xE1o"
+  _summary: "C\xE1c \u0111\xE8n \u0111\u1ECF/cam tr\xEAn c\u1EE5m \u0111\u1ED3ng h\u1ED3 b\xE1o s\u1EF1 c\u1ED1: nhi\u1EC7t \u0111\u1ED9 n\u01B0\u1EDBc l\xE0m m\xE1t cao, \xE1p su\u1EA5t d\u1EA7u th\u1EA5p, \u1EAFc-quy kh\xF4ng s\u1EA1c, phanh/phanh tay, nhi\xEAn li\u1EC7u th\u1EA5p, n\u01B0\u1EDBc trong l\u1ECDc nhi\xEAn li\u1EC7u, l\u1ECDc gi\xF3 ngh\u1EB9t, d\xE2y an to\xE0n."
+  _specs:
+  - _label: 2
+    _value: "Nhi\u1EC7t \u0111\u1ED9 n\u01B0\u1EDBc l\xE0m m\xE1t cao"
+    _unit: 
+  - _label: 3
+    _value: "\xC1p su\u1EA5t d\u1EA7u \u0111\u1ED9ng c\u01A1 th\u1EA5p"
+    _unit: 
+  - _label: 4
+    _value: "\u1EAEc-quy kh\xF4ng s\u1EA1c"
+    _unit: 
+  - _label: 10
+    _value: "Phanh h\u1ECFng / phanh tay \u0111ang g\xE0i"
+    _unit: 
+  - _label: 11
+    _value: "Nhi\xEAn li\u1EC7u th\u1EA5p"
+    _unit: 
+  - _label: 12
+    _value: "N\u01B0\u1EDBc trong l\u1ECDc t\xE1ch n\u01B0\u1EDBc"
+    _unit: 
+  - _label: 13
+    _value: "L\u1ECDc gi\xF3 ngh\u1EB9t"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Quanh hai \u0111\u1ED3ng h\u1ED3 kim tr\xEAn c\u1EE5m \u0111\u1ED3ng h\u1ED3."
+  _usage: "B\u1EADt kh\xF3a \u0111i\u1EC7n: \u0111\xE8n s\xE1ng \u0111\u1EC3 ki\u1EC3m tra. Sau khi n\u1ED5 m\xE1y c\xE1c \u0111\xE8n ph\u1EA3i t\u1EAFt; \u0111\xE8n 10 t\u1EAFt khi \u0111\xE3 nh\u1EA3 phanh tay."
+  _inspection: "Ki\u1EC3m tra \u0111\xE8n s\xE1ng khi b\u1EADt \u0111i\u1EC7n; m\u1EE9c n\u01B0\u1EDBc l\xE0m m\xE1t, d\u1EA7u, c\u1ECDc b\xECnh, d\xE2y \u0111ai m\xE1y ph\xE1t tr\u01B0\u1EDBc ca."
+  _safetyNote: "\u0110\xE8n 2 ho\u1EB7c 3 s\xE1ng khi m\xE1y ch\u1EA1y \u2192 d\u1EEBng khai th\xE1c. \u0110\xE8n 4 s\xE1ng \u2192 b\xE1o k\u1EF9 thu\u1EADt. \u0110\xE8n 10 v\u1EABn s\xE1ng sau khi nh\u1EA3 phanh tay \u2192 d\u1EEBng v\xE0 ki\u1EC3m tra phanh."
+  _source: "M-095 m\u1EE5c 2.4 v\u1ECB tr\xED 2\u20134, 10\u201313 (tr. 2-8 \u2013 2-9)"

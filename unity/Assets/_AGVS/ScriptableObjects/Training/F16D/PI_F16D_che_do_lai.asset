@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F16D_che_do_lai
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: che_do_lai
+  _code: F16D-036
+  _title: "C\xF4ng t\u1EAFc ch\u1ECDn ch\u1EBF \u0111\u1ED9 l\xE1i"
+  _category: "Ch\u1EBF \u0111\u1ED9 l\xE1i"
+  _summary: "Ch\u1ECDn 1 trong 3 ch\u1EBF \u0111\u1ED9 l\xE1i: 2 b\xE1nh tr\u01B0\u1EDBc, 4 b\xE1nh, ho\u1EB7c cua b\xF2 (4 b\xE1nh c\xF9ng h\u01B0\u1EDBng \u0111\u1EC3 xe \u0111i ch\xE9o/ngang)."
+  _specs:
+  - _label: "V\u1ECB tr\xED 1"
+    _value: "L\xE1i 2 b\xE1nh tr\u01B0\u1EDBc"
+    _unit: 
+  - _label: "V\u1ECB tr\xED 2"
+    _value: "L\xE1i 4 b\xE1nh"
+    _unit: 
+  - _label: "V\u1ECB tr\xED 3"
+    _value: "L\xE1i cua b\xF2"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "B\u1EA3ng \u0111i\u1EC1u khi\u1EC3n b\xEAn ph\u1EA3i, h\xE0ng c\xF4ng t\u1EAFc tr\xEAn."
+  _usage: "\u0110i \u0111\u01B0\u1EDDng c\xF4ng v\u1EE5 ho\u1EB7c k\xE9o t\xE0u bay: 2 b\xE1nh tr\u01B0\u1EDBc. \u0110\u1EA9y l\xF9i t\xE0u bay: 4 b\xE1nh. K\xE9o t\xE0u bay g\u1EB7p ch\u01B0\u1EDBng ng\u1EA1i ph\xEDa tr\u01B0\u1EDBc: cua b\xF2 \u0111\u1EC3 \u0111i ngang qua."
+  _inspection: "Ch\u1EC9 b\xE1o ch\u1EBF \u0111\u1ED9 hi\u1EC3n th\u1ECB \u0111\xFAng, b\xE1nh xe ph\u1EA3n \u1EE9ng theo v\xF4-l\u0103ng."
+  _safetyNote: "Trong \u0111i\u1EC1u ki\u1EC7n b\xECnh th\u01B0\u1EDDng c\u1EA5m ch\u1ECDn ch\u1EBF \u0111\u1ED9 l\xE1i cua b\xF2."
+  _source: "M-096 m\u1EE5c 2.3.2.8, 2.4.6, 2.5.2 (tr. 2-6, 2-13, 2-21)"

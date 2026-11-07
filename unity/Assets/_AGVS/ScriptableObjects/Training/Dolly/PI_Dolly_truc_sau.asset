@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Dolly_truc_sau
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: truc_sau
+  _code: DL-08
+  _title: "Tr\u1EE5c sau c\u1ED1 \u0111\u1ECBnh"
+  _category: "B\xE1nh & chuy\u1EC3n h\u01B0\u1EDBng"
+  _summary: "Tr\u1EE5c c\u1ED1 \u0111\u1ECBnh mang 02 c\u1EE5m b\xE1nh sau; c\xF9ng mang tang tr\u1ED1ng phanh c\u1EE7a dolly."
+  _specs:
+  - _label: "Ki\u1EC3u"
+    _value: "Tr\u1EE5c c\u1ED1 \u0111\u1ECBnh"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "D\u01B0\u1EDBi \u0111u\xF4i dolly, g\u1EA7n m\xF3c k\xE9o sau."
+  _usage: "Kh\xF4ng \u0111i\u1EC1u khi\u1EC3n tr\u1EF1c ti\u1EBFp."
+  _inspection: "Tr\u1EE5c kh\xF4ng cong; \u1ED5 bi b\xE1nh sau kh\xF4ng r\u01A1, kh\xF4ng k\xEAu."
+  _safetyNote: "Tr\u1EE5c cong l\xE0m dolly k\xE9o l\u1EC7ch \u2192 kh\xF4ng \u0111\u01B0a v\xE0o \u0111o\xE0n."
+  _source: "M-095 PL2 m\u1EE5c 3b-i (tr. 9-9)"

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_phanh_tay
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: phanh_tay
+  _code: F4D-013
+  _title: "C\u1EA7n phanh tay"
+  _category: "\u0110i\u1EC1u khi\u1EC3n"
+  _summary: "C\u1EA7n phanh tay c\u01A1 kh\xED t\xE1c \u0111\u1ED9ng l\xEAn b\xE1nh sau, gi\u1EEF xe \u0111\u1EE9ng y\xEAn khi \u0111\u1ED7; khi g\xE0i, \u0111\xE8n b\xE1o phanh (v\u1ECB tr\xED 10) s\xE1ng."
+  _specs:
+  - _label: "T\xE1c \u0111\u1ED9ng"
+    _value: "B\xE1nh sau, c\u01A1 kh\xED"
+    _unit: 
+  - _label: "\u0110\xE8n b\xE1o"
+    _value: "V\u1ECB tr\xED 10"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Sau c\u1EA7n s\u1ED1, gi\u1EEFa hai gh\u1EBF."
+  _usage: "Sau khi d\u1EEBng: v\u1EC1 N r\u1ED3i k\xE9o c\u1EA7n phanh l\xEAn. Tr\u01B0\u1EDBc khi ch\u1EA1y: b\u1EA5m n\xFAt \u1EDF \u0111\u1EA7u c\u1EA7n v\xE0 h\u1EA1 c\u1EA7n h\u1EBFt."
+  _inspection: "Ki\u1EC3m tra l\u1EF1c gi\u1EEF \u1EDF khu v\u1EF1c th\u1EED: xe kh\xF4ng tr\xF4i; nh\u1EA3 th\xEC phanh nh\u1EA3 h\u1EBFt."
+  _safetyNote: "Kh\xF4ng d\xF9ng phanh tay thay phanh ch\xE2n \u0111\u1EC3 gi\u1EA3m t\u1ED1c th\xF4ng th\u01B0\u1EDDng."
+  _source: "M-095 m\u1EE5c 2.3.2.5 (tr. 2-6); 3.2, 3.4 (tr. 3-2); Ch.7 (tr. 7-2). G\xF3c c\u1EA7n v\xE0 h\xE0nh tr\xECnh n\xFAt trong \"Xem ho\u1EA1t \u0111\u1ED9ng\" l\xE0 gi\xE1 tr\u1ECB minh ho\u1EA1"

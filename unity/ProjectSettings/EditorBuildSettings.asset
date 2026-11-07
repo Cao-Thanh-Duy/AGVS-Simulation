@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_AGVS/Scenes/Core/Bootstrap.unity
+    guid: 547572b0537d4c144961c1cd955a2ca3
+  - enabled: 1
+    path: Assets/_AGVS/Scenes/Core/MainMenu.unity
+    guid: 514388dd2dd156841a274e7a98b6a996
+  - enabled: 1
+    path: Assets/_AGVS/Scenes/Dev/Sandbox.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/_AGVS/Scenes/Training/F4D_Explore.unity
+    guid: cc524eebbd264f64fa3dabfc820b0587
+  - enabled: 1
+    path: Assets/_AGVS/Scenes/Training/F16D_Explore.unity
+    guid: ebeb2a1a6b1a8b14a80f6a0f4b4f8f78
+  - enabled: 1
+    path: Assets/_AGVS/Scenes/Training/Towbar_Explore.unity
+    guid: 55746ed67b77d4a4d89f84ab02d19ab3
+  - enabled: 1
+    path: Assets/_AGVS/Scenes/Training/Dolly_Explore.unity
+    guid: 7e6542cfd3faab544a7cd9beb90a7cc8
+  - enabled: 1
+    path: Assets/_AGVS/Scenes/Apron/Learn/Apron_T02.unity
+    guid: dcff3ab631cf31546844627082c54489
+  - enabled: 1
+    path: Assets/_AGVS/Scenes/Apron/TSN/Apron_TSN.unity
+    guid: e7ea726443ce62b4899c8b8cb7de38d5
+  - enabled: 1
+    path: Assets/_AGVS/Scenes/Apron/TSN/Parts/Apron_TSN_Logic.unity
+    guid: a8483e92e504ee042ac484994156ca33
+  - enabled: 1
+    path: Assets/_AGVS/Scenes/Apron/TSN/Parts/Apron_TSN_Ground.unity
+    guid: 3a123cbf784260342a2cae3d5a05af49
+  - enabled: 1
+    path: Assets/_AGVS/Scenes/Apron/TSN/Parts/Apron_TSN_Buildings.unity
+    guid: af3602636f82f6e4da1453225e092183
+  - enabled: 1
+    path: Assets/_AGVS/Scenes/Apron/TSN/Parts/Apron_TSN_Lighting.unity
+    guid: 0994b24048805874a9b77d571e3c19c6
+  - enabled: 1
+    path: Assets/_AGVS/Scenes/Apron/TSN/Parts/Apron_TSN_Props.unity
+    guid: 776747d326b86de4187bddf79e745039
+  - enabled: 1
+    path: Assets/_AGVS/Scenes/Apron/TSN/Parts/Apron_TSN_Scenery.unity
+    guid: 488f139dc4e288047b235fb2a9b051f8
+  - enabled: 1
+    path: Assets/_AGVS/Scenes/Apron/Drive/Apron_F4D_Drive.unity
+    guid: b5128f0d31dab1e4695cc3a710dea280
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

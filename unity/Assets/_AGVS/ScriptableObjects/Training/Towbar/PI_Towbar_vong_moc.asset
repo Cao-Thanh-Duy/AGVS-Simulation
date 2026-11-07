@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Towbar_vong_moc
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: vong_moc
+  _code: CK-02
+  _title: "V\xF2ng tr\xF2n m\xF3c k\xE9o"
+  _category: "Li\xEAn k\u1EBFt"
+  _summary: "V\xF2ng th\xE9p c\u1ED1 \u0111\u1ECBnh \u1EDF \u0111\u1EA7u c\u1EA7n ph\xEDa xe, c\u1EAFm v\xE0o ch\u1ED1t k\xE9o (m\xF3c k\xE9o) \u1EDF \u0111\u1EA7u ho\u1EB7c \u0111u\xF4i xe k\xE9o \u0111\u1EA9y F16D. V\xF2ng b\u1EC1n, kh\xF4ng m\xE0i m\xF2n, kh\xF4ng v\u1EE1, kh\xF4ng bi\u1EBFn d\u1EA1ng khi d\xF9ng."
+  _specs:
+  - _label: "\u0110\u01B0\u1EDDng k\xEDnh trong"
+    _value: 76,2
+    _unit: mm
+  - _label: "Ki\u1EC3u"
+    _value: "C\u1ED1 \u0111\u1ECBnh"
+    _unit: 
+  - _label: "N\u1ED1i v\u1EDBi"
+    _value: "Ch\u1ED1t k\xE9o c\u1EE7a xe k\xE9o \u0111\u1EA9y"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "\u0110\u1EA7u c\u1EA7n ph\xEDa xe k\xE9o \u0111\u1EA9y \u2014 trong m\xF4 h\xECnh l\xE0 \u0111\u1EA7u g\u1EA7n c\u1ED5ng x\u01B0\u1EDFng, cao ngang ch\u1ED1t m\xF3c k\xE9o c\u1EE7a F16D."
+  _usage: "Ng\u01B0\u1EDDi h\u1ED7 tr\u1EE3 d\xF9ng b\u01A1m tay n\xE2ng v\xF2ng m\xF3c ngang ch\u1ED1t k\xE9o tr\xEAn xe; xe ti\u1EBFn r\u1EA5t ch\u1EADm (< 5 km/h) cho v\xF2ng l\u1ECDt v\xE0o ch\u1ED1t; c\xE0i ch\u1ED1t k\xE9o v\xE0 kho\xE1 l\u1EA1i, l\u1EAFc nh\u1EB9 ki\u1EC3m tra."
+  _inspection: "V\xF2ng tr\xF2n \u0111\u1EC1u, kh\xF4ng m\xF2n, n\u1EE9t, bi\u1EBFn d\u1EA1ng; \u0111\u1ED9 r\u01A1 khi l\u1EAFp v\u1EDBi ch\u1ED1t."
+  _safetyNote: "Kh\xF4ng d\xF9ng v\xF2ng m\xF3c bi\u1EBFn d\u1EA1ng ho\u1EB7c sai c\u1EE1. Kh\xF4ng \u0111\u1EE9ng gi\u1EEFa xe v\xE0 c\u1EA7n k\xE9o khi xe ti\u1EBFp c\u1EADn."
+  _source: "M-096 m\u1EE5c 8.3.2, 8.4.2, 12.3.5, 12.5.1 (tr. 8-19 \u2013 8-20, 12-5, 12-8)"

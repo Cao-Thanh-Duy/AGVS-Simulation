@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_bang_dong_ho
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: bang_dong_ho
+  _title: "B\u1EA3ng \u0111\u1ED3ng h\u1ED3 & \u0111\xE8n b\xE1o"
+  _category: "\u0110i\u1EC1u khi\u1EC3n"
+  _summary: 
+  _specs: []
+  _image: {fileID: 0}
+  _safetyNote: 

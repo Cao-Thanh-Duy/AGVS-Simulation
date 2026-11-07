@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F16D_man_hinh_edm
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: man_hinh_edm
+  _code: F16D-035
+  _title: "M\xE0n h\xECnh EDM"
+  _category: "M\xE0n h\xECnh"
+  _summary: "M\xE0n h\xECnh \u0111i\u1EC7n t\u1EED hi\u1EC3n th\u1ECB t\xECnh tr\u1EA1ng k\u1EF9 thu\u1EADt xe: \u0111\u1ED3ng h\u1ED3 t\u1ED1c \u0111\u1ED9, m\u1EE9c nhi\xEAn li\u1EC7u v\xE0 trang th\xF4ng s\u1ED1 \u2014 gi\u1EDD m\xE1y, \u0111i\u1EC7n \xE1p \u1EAFc-quy, nhi\u1EC7t \u0111\u1ED9 d\u1EA7u h\u1ED9p s\u1ED1, \xE1p su\u1EA5t th\u1EE7y l\u1EF1c, l\u1ED7i."
+  _specs:
+  - _label: "\u0110\u1ED3ng h\u1ED3"
+    _value: "T\u1ED1c \u0111\u1ED9, m\u1EE9c nhi\xEAn li\u1EC7u"
+    _unit: 
+  - _label: "Trang th\xF4ng s\u1ED1"
+    _value: "C\u1EA7u sau, h\u01B0\u1EDBng & s\u1ED1, gi\u1EDD m\xE1y"
+    _unit: 
+  - _label: "C\u1EA3nh b\xE1o"
+    _value: "\u0110i\u1EC7n \xE1p, nhi\u1EC7t d\u1EA7u h\u1ED9p s\u1ED1, \xE1p su\u1EA5t th\u1EE7y l\u1EF1c, l\u1ED7i"
+    _unit: 
+  - _label: "Trang kh\xE1c"
+    _value: "L\u1ECBch s\u1EED h\u01B0 h\u1ECFng, l\u1ECBch s\u1EED b\u1EA3o d\u01B0\u1EE1ng"
+    _unit: 
+  - _label: "N\xFAt b\u1EA5m"
+    _value: "7 n\xFAt m\u1ED7i b\xEAn m\xE0n"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Ph\xEDa tr\u01B0\u1EDBc ng\u01B0\u1EDDi l\xE1i, sau v\xF4-l\u0103ng."
+  _usage: "Theo d\xF5i tr\u01B0\u1EDBc v\xE0 trong khi ch\u1EA1y; d\xF9ng c\xE1c n\xFAt hai b\xEAn m\xE0n \u0111\u1EC3 chuy\u1EC3n trang th\xF4ng s\u1ED1, l\u1ECBch s\u1EED h\u01B0 h\u1ECFng, b\u1EA3o d\u01B0\u1EE1ng."
+  _inspection: "Ki\u1EC3m tra \u1EDF 2 ch\u1EBF \u0111\u1ED9 (b\u1EADt kh\xF3a \u0111i\u1EC7n, n\u1ED5 m\xE1y): kh\xF4ng c\xF3 \u0111\xE8n b\xE1o l\u1ED7i, c\xE1c th\xF4ng s\u1ED1 trong gi\u1EDBi h\u1EA1n."
+  _safetyNote: "C\xF3 c\u1EA3nh b\xE1o l\u1ED7i \u2192 d\u1EEBng xe an to\xE0n v\xE0 b\xE1o k\u1EF9 thu\u1EADt."
+  _source: "M-096 m\u1EE5c 2.4.5, 2.4.7\u20132.4.9 (tr. 2-13 \u2013 2-16); m\u1EE5c 7.4"

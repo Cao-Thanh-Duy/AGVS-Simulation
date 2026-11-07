@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_tong_quan
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: tong_quan
+  _title: "T\u1ED5ng quan xe F4D"
+  _category: "T\u1ED5ng quan"
+  _summary: 
+  _specs:
+  - _label: "H\xE3ng s\u1EA3n xu\u1EA5t"
+    _value: 
+    _unit: 
+  - _label: Model
+    _value: 
+    _unit: 
+  - _label: "Lo\u1EA1i xe"
+    _value: 
+    _unit: 
+  - _label: "Chi\u1EC1u d\xE0i"
+    _value: 
+    _unit: 
+  - _label: "Chi\u1EC1u r\u1ED9ng"
+    _value: 
+    _unit: 
+  - _label: "Chi\u1EC1u cao"
+    _value: 
+    _unit: 
+  - _label: "Kh\u1ED1i l\u01B0\u1EE3ng b\u1EA3n th\xE2n"
+    _value: 
+    _unit: 
+  - _label: "L\u1EF1c k\xE9o t\u1ED1i \u0111a"
+    _value: 
+    _unit: 
+  - _label: "\u0110\u1ED9ng c\u01A1"
+    _value: 
+    _unit: 
+  - _label: "C\xF4ng su\u1EA5t"
+    _value: 
+    _unit: 
+  - _label: "T\u1ED1c \u0111\u1ED9 t\u1ED1i \u0111a"
+    _value: 
+    _unit: 
+  - _label: "Nhi\xEAn li\u1EC7u"
+    _value: 
+    _unit: 
+  _image: {fileID: 0}
+  _safetyNote: 

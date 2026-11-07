@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_khoang_dong_co
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: khoang_dong_co
+  _code: F4D-003
+  _title: "N\u1EAFp m\xE1y & \u0111\u1ED9ng c\u01A1 Cummins"
+  _category: "\u0110\u1ED9ng l\u1EF1c & truy\u1EC1n \u0111\u1ED9ng"
+  _summary: "D\u01B0\u1EDBi n\u1EAFp m\xE1y l\xE0 \u0111\u1ED9ng c\u01A1 diesel Cummins QSF 2.8t3NA60 \u2014 4 xy-lanh th\u1EB3ng h\xE0ng, 2,8 l\xEDt, l\xE0m m\xE1t b\u1EB1ng n\u01B0\u1EDBc, phun nhi\xEAn li\u1EC7u \u0111i\u1EC7n t\u1EED. M\xF4-men qua h\u1ED9p s\u1ED1 t\u1EF1 \u0111\u1ED9ng OKAMURA, tr\u1EE5c c\xE1c-\u0111\u0103ng v\xE0 kh\u1EDBp n\u1ED1i t\u1EDBi c\u1EA7u sau ch\u1EE7 \u0111\u1ED9ng."
+  _specs:
+  - _label: "\u0110\u1ED9ng c\u01A1"
+    _value: Cummins QSF 2.8t3NA60
+    _unit: 
+  - _label: "C\xF4ng su\u1EA5t"
+    _value: 43 kW @ 2.500
+    _unit: "v\xF2ng/ph\xFAt"
+  - _label: "Dung t\xEDch"
+    _value: 2,8
+    _unit: "l\xEDt"
+  - _label: "H\u1ED9p s\u1ED1"
+    _value: "OKAMURA t\u1EF1 \u0111\u1ED9ng: D, L, R (+ N)"
+    _unit: 
+  - _label: "D\u1EA7u h\u1ED9p s\u1ED1"
+    _value: "DEXRON G III \u2014 ki\u1EC3m tra m\u1ED7i 100 gi\u1EDD"
+    _unit: 
+  - _label: "C\u1EA7u ch\u1EE7 \u0111\u1ED9ng"
+    _value: "C\u1EA7u sau"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "\u0110\u1EA7u xe, ph\xEDa tr\u01B0\u1EDBc cabin; m\u1EDF n\u1EAFp m\xE1y b\u1EB1ng tay n\u1EAFm tr\u1EAFng \u1EDF m\xE9p tr\u01B0\u1EDBc."
+  _usage: "Kh\u1EDFi \u0111\u1ED9ng: c\u1EA7n s\u1ED1 N, g\xE0i phanh tay, b\u1EADt kh\xF3a \u0111i\u1EC7n v\xE0 ch\u1EDD \u0111\xE8n h\xE2m n\xF3ng t\u1EAFt (5\u201310 gi\xE2y), r\u1ED3i kh\u1EDFi \u0111\u1ED9ng. T\u0103ng ga \xEAm, ph\xF9 h\u1EE3p t\u1EA3i k\xE9o."
+  _inspection: "M\u1EDF n\u1EAFp m\xE1y: r\xF2 r\u1EC9 d\u1EA7u, n\u01B0\u1EDBc l\xE0m m\xE1t, nhi\xEAn li\u1EC7u; d\xE2y cua-roa; b\xECnh n\u01B0\u1EDBc ph\u1EE5 (nh\u1EF1a tr\u1EAFng) gi\u1EEFa Min\u2013Max; ti\u1EBFng n\u1ED5, rung, m\xE0u kh\xED x\u1EA3. D\u01B0\u1EDBi g\u1EA7m: r\xF2 d\u1EA7u h\u1ED9p s\u1ED1, c\u1EA7u; kh\u1EDBp c\xE1c-\u0111\u0103ng kh\xF4ng r\u01A1, kh\xF4ng rung."
+  _safetyNote: "D\u1EEBng khai th\xE1c khi c\u1EA3nh b\xE1o \xE1p su\u1EA5t d\u1EA7u ho\u1EB7c nhi\u1EC7t \u0111\u1ED9 n\u01B0\u1EDBc l\xE0m m\xE1t s\xE1ng. Ch\u1EC9 m\u1EDF n\u1EAFp k\xE9t khi \u0111\u1ED9ng c\u01A1 ngu\u1ED9i."
+  _source: "M-095 m\u1EE5c 2.3.2.2\u20132.3.2.3 (tr. 2-4); 3.1\u20133.2 (tr. 3-1 \u2013 3-2); 4-5, 4-7 \u2013 4-8"

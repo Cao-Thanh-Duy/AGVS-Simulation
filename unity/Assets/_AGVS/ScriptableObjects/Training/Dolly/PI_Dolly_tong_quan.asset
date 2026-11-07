@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Dolly_tong_quan
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: tong_quan
+  _code: DL-00
+  _title: "Dolly h\xE0nh l\xFD 5 feet"
+  _category: "T\u1ED5ng quan"
+  _summary: "R\u01A1-mo\xF3c chuy\xEAn d\xF9ng ch\u1EDF th\xF9ng (container) h\xE0nh l\xFD LD1, LD2, LD3\u2026 tr\xEAn s\xE2n \u0111\u1ED7. C\xE1c dolly n\u1ED1i v\u1EDBi nhau th\xE0nh \u0111o\xE0n, \u0111\u01B0\u1EE3c xe \u0111\u1EA7u k\xE9o (F4D) k\xE9o t\u1EEB kho/nh\xE0 ga ra t\xE0u bay v\xE0 ng\u01B0\u1EE3c l\u1EA1i. S\xE0n c\xF3 hai d\xE3y con l\u0103n v\xE0 c\xF3 th\u1EC3 quay tr\xF2n 360\xB0."
+  _specs:
+  - _label: "L\u1ECDt l\xF2ng s\xE0n r\u1ED9ng (ch\u1ED1t h\xE3m ph\u1EA3i \u2192 tr\xE1i)"
+    _value: 1.560
+    _unit: mm
+  - _label: "L\u1ECDt l\xF2ng s\xE0n d\xE0i"
+    _value: 1.575
+    _unit: mm
+  - _label: "Chi\u1EC1u cao m\u1EB7t s\xE0n"
+    _value: 508
+    _unit: mm
+  - _label: "Tr\u1ECDng t\u1EA3i t\u1ED1i \u0111a"
+    _value: 1.600
+    _unit: kg
+  - _label: "S\xE0n quay"
+    _value: 360
+    _unit: "\xB0"
+  - _label: "\u0110o\xE0n k\xE9o t\u1ED1i \u0111a"
+    _value: "4 dolly, t\u1ED5ng d\xE0i \u2264 12,2 m"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Dolly \u0111\u1EB7t tr\xEAn s\xE0n x\u01B0\u1EDFng, c\xE0ng k\xE9o du\u1ED7i v\u1EC1 ph\xEDa tr\u01B0\u1EDBc, cao ngang h\u1ECDng m\xF3c k\xE9o sau c\u1EE7a xe F4D."
+  _usage: "\u0110i quanh dolly \u0111\u1EC3 t\xECm t\u1EEBng b\u1ED9 ph\u1EADn: nh\xECn v\xE0o b\u1ED9 ph\u1EADn \u0111\u1EC3 l\xE0m s\xE1ng, b\u1EA5m E \u0111\u1EC3 m\u1EDF th\u1EBB th\xF4ng tin. Ng\u01B0\u1EDDi l\xE1i xe \u0111\u1EA7u k\xE9o ki\u1EC3m tra, b\u1EA3o d\u01B0\u1EE1ng dolly h\u1EB1ng ng\xE0y tr\u01B0\u1EDBc khi \u0111\u01B0a v\xE0o s\u1EED d\u1EE5ng."
+  _inspection: "H\u1EB1ng ng\xE0y (M-095 PL2 m\u1EE5c 4\u20135): ch\u1ED1t an to\xE0n sau v\xE0 h\xF4ng; h\u1EC7 th\u1ED1ng phanh (cam, c\u1EA7n phanh, m\xE1 phanh); khung v\xE0 con l\u0103n (rulo); b\xE1nh tr\u01B0\u1EDBc v\xE0 sau; c\xE0ng ch\u1EEF A, m\xF3c k\xE9o."
+  _safetyNote: "Xe \u0111\u1EA7u k\xE9o kh\xF4ng k\xE9o qu\xE1 4 dolly, t\u1ED5ng chi\u1EC1u d\xE0i c\xE1c dolly \u2264 12,2 m (kh\xF4ng k\u1EC3 c\u1EA7n k\xE9o). Ch\u1EC9 th\xE1o dolly khi xe \u0111\xE3 d\u1EEBng h\u1EB3n; kh\xF4ng v\u1EEBa ch\u1EA1y v\u1EEBa x\u1EA3 dolly. Kh\xF4ng \u0111\u1EE9ng gi\u1EEFa xe v\xE0 dolly khi l\xF9i \u0111\u1EA5u n\u1ED1i."
+  _source: "M-095 Ph\u1EE5 l\u1EE5c 2 m\u1EE5c 1\u20132, 4\u20135 (tr. 9-8 \u2013 9-11); quy \u0111\u1ECBnh khai th\xE1c (gi\u1EDBi h\u1EA1n \u0111o\xE0n dolly)"

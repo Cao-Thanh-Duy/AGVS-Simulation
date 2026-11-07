@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_den_nhan_biet
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: den_nhan_biet
+  _code: F4D-037
+  _title: "\u0110\xE8n nh\u1EADn bi\u1EBFt (\u0111\xE8n xoay tr\xEAn n\xF3c)"
+  _category: "\u0110\xE8n & t\xEDn hi\u1EC7u"
+  _summary: "\u0110\xE8n xoay m\xE0u cam tr\xEAn n\xF3c cabin gi\xFAp ng\u01B0\u1EDDi v\xE0 ph\u01B0\u01A1ng ti\u1EC7n kh\xE1c tr\xEAn s\xE2n \u0111\u1ED7 nh\u1EADn bi\u1EBFt xe \u0111ang ho\u1EA1t \u0111\u1ED9ng."
+  _specs:
+  - _label: "M\xE0u"
+    _value: "Cam (h\u1ED5 ph\xE1ch)"
+    _unit: 
+  - _label: "V\u1ECB tr\xED"
+    _value: "Gi\u1EEFa n\xF3c cabin"
+    _unit: 
+  - _label: "C\xF4ng t\u1EAFc"
+    _value: "V\u1ECB tr\xED 16 \u2014 \u0111\xE8n nh\u1EADn bi\u1EBFt"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Ch\xEDnh gi\u1EEFa n\xF3c cabin."
+  _usage: "B\u1EADt tr\u01B0\u1EDBc khi \u0111i v\xE0o v\xF9ng s\xE2n \u0111\u1ED7 theo quy \u0111\u1ECBnh ca tr\u1EF1c, gi\u1EEF b\u1EADt su\u1ED1t th\u1EDDi gian xe ho\u1EA1t \u0111\u1ED9ng."
+  _inspection: "B\u1EADt c\xF4ng t\u1EAFc, quan s\xE1t \u0111\xE8n xoay s\xE1ng t\u1EEB b\xEAn ngo\xE0i."
+  _safetyNote: "Kh\xF4ng v\u1EADn h\xE0nh khi \u0111\xE8n nh\u1EADn bi\u1EBFt b\u1EAFt bu\u1ED9c b\u1ECB h\u1ECFng."
+  _source: "M-095 m\u1EE5c 2.4 v\u1ECB tr\xED 16 (tr. 2-10); 2.3.2.6"

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Towbar_khung_banh
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: khung_banh
+  _code: CK-11
+  _title: "Khung gi\xE1 \u0111\u1EE1 b\xE1nh xe"
+  _category: "B\xE1nh & khung"
+  _summary: "Khung gi\xE1 \u0111\u1EE1 mang tr\u1EE5c v\xE0 hai b\xE1nh xe, xoay quanh b\u1EA3n l\u1EC1 d\u01B0\u1EDBi th\xE2n \u1ED1ng. Xy lanh thu\u1EF7 l\u1EF1c \u0111\u1EA9y khung \u0111\u1EC3 h\u1EA1 b\xE1nh (n\xE2ng m\u0169i c\u1EA7n) ho\u1EB7c thu b\xE1nh l\xEAn khi c\u1EA7n \u0111\xE3 l\u1EAFp v\xE0o xe."
+  _specs:
+  - _label: "B\xE1nh xe"
+    _value: 2
+    _unit: "b\xE1nh"
+  - _label: "\u0110i\u1EC1u ch\u1EC9nh \u0111\u1ED9 cao"
+    _value: "B\u1EB1ng xy lanh thu\u1EF7 l\u1EF1c"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "D\u01B0\u1EDBi gi\u1EEFa th\xE2n \u1ED1ng, b\u1EA3n l\u1EC1 ngay d\u01B0\u1EDBi xy lanh."
+  _usage: "B\xE1nh h\u1EA1: d\u1EAFt c\u1EA7n b\u1EB1ng tay, c\u0103n cao \u0111\u1ED9. B\xE1nh thu: khi k\xE9o/\u0111\u1EA9y t\xE0u bay, b\xE1nh kh\xF4ng \u0111\u01B0\u1EE3c ch\u1EA1m \u0111\u1EA5t."
+  _inspection: "Khung, b\u1EA3n l\u1EC1, tr\u1EE5c kh\xF4ng cong, n\u1EE9t; ch\u1ED1t b\u1EA3n l\u1EC1 \u0111\u1EE7."
+  _safetyNote: "Kh\xF4ng \u0111\u1EE9ng/\u0111\u1EB7t ch\xE2n d\u01B0\u1EDBi khung khi n\xE2ng h\u1EA1."
+  _source: "M-096 m\u1EE5c 12.3.4 (tr. 12-5), 8.3.1 f)"

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Dolly_con_lan
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: con_lan
+  _code: DL-03
+  _title: "D\xE3y con l\u0103n"
+  _category: "S\xE0n"
+  _summary: "B\u1EC1 m\u1EB7t ch\u1ECBu t\u1EA3i g\u1ED3m 02 d\xE3y con l\u0103n h\xECnh \u1ED1ng, c\xE1c tr\u1EE5c song song nhau; \u1ED5 \u0111\u1EE1 th\u01B0\u1EDDng l\xE0 \u1ED5 bi c\u1EA7u. Th\xF9ng h\xE0ng l\u0103n tr\xEAn con l\u0103n \u0111\u1EC3 \u0111\u01B0a l\xEAn/xu\u1ED1ng dolly."
+  _specs:
+  - _label: "S\u1ED1 d\xE3y"
+    _value: "2 (\xD7 6 con l\u0103n tr\xEAn m\xF4 h\xECnh)"
+    _unit: 
+  - _label: "\u0110\u01B0\u1EDDng k\xEDnh con l\u0103n"
+    _value: 89
+    _unit: mm
+  - _label: "Kho\u1EA3ng c\xE1ch 2 tr\u1EE5c con l\u0103n"
+    _value: "254 ho\u1EB7c 305 (m\xF4 h\xECnh: 254)"
+    _unit: mm
+  - _label: "\u1ED4 \u0111\u1EE1"
+    _value: "\u1ED4 bi c\u1EA7u"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Hai d\xE3y tr\xEAn m\u1EB7t s\xE0n, hai b\xEAn l\u1ED1i \u0111i gi\u1EEFa."
+  _usage: "\u0110\u1EA9y th\xF9ng c\xF3 ki\u1EC3m so\xE1t tr\xEAn con l\u0103n r\u1ED3i g\xE0i ch\u1ED1t an to\xE0n tr\u01B0\u1EDBc khi k\xE9o."
+  _inspection: "Con l\u0103n (rulo) quay t\u1EF1 do, kh\xF4ng k\u1EB9t c\u1EE9ng, kh\xF4ng m\u1EA5t ch\u1ED1t, kh\xF4ng g\xE3y; tr\u1EE5c c\xF2n ch\u1EAFc."
+  _safetyNote: "Kh\xF4ng \u0111\u01B0a tay v\xE0o khe con l\u0103n khi th\xF9ng \u0111ang chuy\u1EC3n \u0111\u1ED9ng."
+  _source: "M-095 PL2 m\u1EE5c 3a, 5 \"To\xE0n b\u1ED9 khung, rulo\" (tr. 9-9, 9-11)"

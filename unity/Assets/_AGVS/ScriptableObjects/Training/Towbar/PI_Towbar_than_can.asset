@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Towbar_than_can
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: than_can
+  _code: CK-01
+  _title: "Th\xE2n c\u1EA7n k\xE9o"
+  _category: "K\u1EBFt c\u1EA5u"
+  _summary: "\u1ED0ng th\xE9p d\xE0y, c\u1EE9ng \u2014 ph\u1EA7n ch\u1ECBu l\u1EF1c ch\xEDnh, truy\u1EC1n l\u1EF1c k\xE9o/\u0111\u1EA9y v\xE0 l\u1EF1c quay (\u0111\u1ED5i h\u01B0\u1EDBng) t\u1EEB xe k\xE9o \u0111\u1EA9y sang c\xE0ng tr\u01B0\u1EDBc t\xE0u bay. Hai \u0111\u1EA7u \u1ED1ng b\u1EAFt v\xF2ng m\xF3c k\xE9o v\xE0 \u0111\u1EA7u m\xF3c n\u1ED1i c\xE0ng tr\u01B0\u1EDBc; d\u01B0\u1EDBi \u1ED1ng c\xF3 hai ch\xE2n \u0111\u1EE1."
+  _specs:
+  - _label: "Chi\u1EC1u d\xE0i c\u1EA7n"
+    _value: 5.270
+    _unit: mm
+  - _label: "Tr\u1ECDng l\u01B0\u1EE3ng c\u1EA7n"
+    _value: 260
+    _unit: kg
+  - _label: "V\u1EADt li\u1EC7u"
+    _value: "\u1ED0ng th\xE9p d\xE0y"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "To\xE0n b\u1ED9 ph\u1EA7n \u1ED1ng s\u01A1n xanh gi\u1EEFa v\xF2ng m\xF3c k\xE9o v\xE0 \u0111\u1EA7u m\xF3c n\u1ED1i c\xE0ng tr\u01B0\u1EDBc."
+  _usage: "Ng\u01B0\u1EDDi d\xF9ng kh\xF4ng thao t\xE1c tr\xEAn th\xE2n; ch\u1EC9 k\xE9o/\u0111\u1EA9y khi c\u1EA3 hai \u0111\u1EA7u c\u1EA7n \u0111\xE3 kho\xE1 ch\u1EAFc."
+  _inspection: "Quan s\xE1t th\xE2n kh\xF4ng n\u1EE9t, cong, m\xF3p; m\u1ED1i h\xE0n v\xE0 m\u1ED1i n\u1ED1i kh\xF4ng l\u1ECFng; kh\xF4ng c\xF3 v\u1EBFt va \u0111\u1EADp m\u1EDBi."
+  _safetyNote: "Kh\xF4ng d\xF9ng c\u1EA7n k\xE9o b\u1ECB cong, n\u1EE9t ho\u1EB7c kh\xF4ng \u0111\xFAng c\u1EA5u h\xECnh t\xE0u bay."
+  _source: "M-096 m\u1EE5c 12.3.2, 12.3.3 v\u1ECB tr\xED 1 (tr. 12-3 \u2013 12-4); Danh m\u1EE5c linh ki\u1EC7n (Thi\u1EBFt b\u1ECB li\xEAn quan)"

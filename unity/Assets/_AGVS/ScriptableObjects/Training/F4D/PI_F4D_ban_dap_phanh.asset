@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_ban_dap_phanh
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: ban_dap_phanh
+  _code: F4D-020
+  _title: "B\xE0n \u0111\u1EA1p phanh"
+  _category: "\u0110i\u1EC1u khi\u1EC3n"
+  _summary: "B\xE0n \u0111\u1EA1p phanh ch\xEDnh: phanh d\u1EA7u ki\u1EC3u tang tr\u1ED1ng t\u1EA1i b\xE1nh, c\xF3 tr\u1EE3 l\u1EF1c ch\xE2n kh\xF4ng gi\xFAp gi\u1EA3m l\u1EF1c ch\xE2n."
+  _specs:
+  - _label: "Lo\u1EA1i phanh"
+    _value: "D\u1EA7u, tang tr\u1ED1ng"
+    _unit: 
+  - _label: "Tr\u1EE3 l\u1EF1c"
+    _value: "Ch\xE2n kh\xF4ng"
+    _unit: 
+  - _label: "\u0110\u1ED9 r\u01A1 (tham kh\u1EA3o)"
+    _value: "1\u20132"
+    _unit: cm
+  _image: {fileID: 0}
+  _location: "S\xE0n cabin, b\xEAn tr\xE1i b\xE0n \u0111\u1EA1p ga."
+  _usage: "Nh\u1EA3 ga ho\xE0n to\xE0n, chuy\u1EC3n ch\xE2n ph\u1EA3i sang phanh, \u0111\u1EA1p t\u0103ng d\u1EA7n; d\u1EEBng xong v\u1EC1 N v\xE0 g\xE0i phanh tay. D\u1EF1 tr\xF9 qu\xE3ng d\u1EEBng d\xE0i h\u01A1n khi k\xE9o mo\xF3c."
+  _inspection: "Th\u1EED \u1EDF khu v\u1EF1c th\u1EED: cho xe nh\xEDch ti\u1EBFn r\u1ED3i \u0111\u1EA1p phanh t\u1EEB t\u1EEB \u2014 xe d\u1EEBng \u0111\u01B0\u1EE3c, l\u1EF1c \u0111\u1EA1p nh\u1EB9, b\xE0n \u0111\u1EA1p h\u1ED3i v\u1EC1, kh\xF4ng \u0111\xE8n b\xE1o l\u1ED7i."
+  _safetyNote: "B\xE0n \u0111\u1EA1p m\u1EC1m, kh\xF4ng h\u1ED3i, phanh l\u1EC7ch ho\u1EB7c y\u1EBFu \u2192 ng\u1EEBng d\xF9ng."
+  _source: "M-095 m\u1EE5c 2.3.2.5 (tr. 2-6); 3.4; 4-6. H\xE0nh tr\xECnh b\xE0n \u0111\u1EA1p trong \"Xem ho\u1EA1t \u0111\u1ED9ng\" l\xE0 gi\xE1 tr\u1ECB minh ho\u1EA1; model ch\u01B0a t\xE1ch \u0111\xE8n phanh v\u1EDBi \u0111\xE8n k\xEDch th\u01B0\u1EDBc (khi phanh c\u1EA3 8 \xF4 \u0111\u1ECF s\xE1ng m\u1EA1nh)"

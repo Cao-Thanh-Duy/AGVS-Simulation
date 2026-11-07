@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_bang_dong_ho
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: bang_dong_ho
+  _code: F4D-022
+  _title: "B\u1EA3ng \u0111\u1ED3ng h\u1ED3"
+  _category: "\u0110\u1ED3ng h\u1ED3 & c\u1EA3nh b\xE1o"
+  _summary: "B\u1EA3ng \u0111\u1ED3ng h\u1ED3 ph\xEDa tr\u01B0\u1EDBc ng\u01B0\u1EDDi l\xE1i g\u1ED3m 22 v\u1ECB tr\xED: \u0111\u1ED3ng h\u1ED3, \u0111\xE8n c\u1EA3nh b\xE1o v\xE0 \u0111\xE8n b\xE1o (1\u201315), c\xE1c c\xF4ng t\u1EAFc (16\u201322) \u1EDF hai c\xE1nh tr\xE1i."
+  _specs:
+  - _label: 1
+    _value: "\u0110\u1ED3ng h\u1ED3 nhi\u1EC7t \u0111\u1ED9 d\u1EA7u h\u1ED9p s\u1ED1"
+    _unit: 
+  - _label: "2\u20134, 10\u201313"
+    _value: "\u0110\xE8n c\u1EA3nh b\xE1o"
+    _unit: 
+  - _label: "5\u20139"
+    _value: "\u0110\xE8n b\xE1o \u0111\xE8n xe, xi-nhan, s\u1ED1"
+    _unit: 
+  - _label: 14
+    _value: "\u0110\u1ED3ng h\u1ED3 m\u1EE9c nhi\xEAn li\u1EC7u"
+    _unit: 
+  - _label: 15
+    _value: "M\xE0n h\xECnh th\xF4ng s\u1ED1"
+    _unit: 
+  - _label: "16\u201322"
+    _value: "C\xF4ng t\u1EAFc"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Tr\xEAn t\xE1p-l\xF4, gi\u1EEFa cabin, ph\xEDa tr\u01B0\u1EDBc v\xF4-l\u0103ng."
+  _usage: "B\u1EADt kh\xF3a \u0111i\u1EC7n: ki\u1EC3m tra \u0111\xE8n s\xE1ng; sau khi n\u1ED5 m\xE1y theo d\xF5i \u0111\u1ED3ng h\u1ED3 v\xE0 \u0111\xE8n c\u1EA3nh b\xE1o su\u1ED1t khi l\xE1i."
+  _inspection: "Ki\u1EC3m tra \u0111\u1ED3ng h\u1ED3, m\xE0n h\xECnh hi\u1EC3n th\u1ECB sau khi b\u1EADt \u0111i\u1EC7n; kh\xF4ng c\xF2n \u0111\xE8n c\u1EA3nh b\xE1o sau kh\u1EDFi \u0111\u1ED9ng."
+  _safetyNote: "C\xF3 c\u1EA3nh b\xE1o khi xe ho\u1EA1t \u0111\u1ED9ng \u2192 d\u1EEBng an to\xE0n v\xE0 b\xE1o k\u1EF9 thu\u1EADt."
+  _source: "M-095 m\u1EE5c 2.4 (tr. 2-8 \u2013 2-10)"

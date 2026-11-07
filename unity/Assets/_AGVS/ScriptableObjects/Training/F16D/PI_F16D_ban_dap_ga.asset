@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F16D_ban_dap_ga
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: ban_dap_ga
+  _code: F16D-027
+  _title: "B\xE0n \u0111\u1EA1p ga"
+  _category: "\u0110i\u1EC1u khi\u1EC3n"
+  _summary: "B\xE0n \u0111\u1EA1p b\xEAn ph\u1EA3i (v\u1ECB tr\xED 1) \u0111i\u1EC1u khi\u1EC3n t\u1ED1c \u0111\u1ED9 \u0111\u1ED9ng c\u01A1 v\xE0 t\u1ED1c \u0111\u1ED9 xe."
+  _specs:
+  - _label: "V\u1ECB tr\xED"
+    _value: "1 \u2014 b\xEAn ph\u1EA3i"
+    _unit: 
+  - _label: "Ch\xE2n \u0111i\u1EC1u khi\u1EC3n"
+    _value: "Ch\xE2n ph\u1EA3i"
+    _unit: 
+  - _label: "T\u1ED1c \u0111\u1ED9 t\u1ED1i \u0111a"
+    _value: "30 km/h (kh\xF4ng t\u1EA3i)"
+    _unit: 
+  - _label: "Khi k\xE9o/\u0111\u1EA9y t\xE0u bay"
+    _value: "\u2264 10 km/h"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "S\xE0n cabin, b\xEAn ph\u1EA3i b\xE0n \u0111\u1EA1p phanh."
+  _usage: "Sau khi ch\u1ECDn s\u1ED1 v\xE0 nh\u1EA3 phanh ch\xE2n, t\u1EEB t\u1EEB \u0111\u1EA1p ga cho xe chuy\u1EC3n \u0111\u1ED9ng. V\u1EDBi h\u1ED9p s\u1ED1 Power Shift ch\u1EC9 d\xF9ng 01 ch\xE2n ph\u1EA3i cho c\u1EA3 ga v\xE0 phanh."
+  _inspection: "L\xE0m quen ch\xE2n ga tr\u01B0\u1EDBc khi ch\u1EA1y; b\xE0n \u0111\u1EA1p h\u1ED3i v\u1EC1 t\u1EF1 do, kh\xF4ng k\u1EB9t."
+  _safetyNote: "Kh\xF4ng t\u0103ng t\u1ED1c ho\u1EB7c d\u1EEBng \u0111\u1ED9t ng\u1ED9t khi \u0111ang k\xE9o/\u0111\u1EA9y t\xE0u bay."
+  _source: "M-096 m\u1EE5c 2.4.1, 2.5.3 (tr. 2-10, 2-21); m\u1EE5c 7.3; Ch.8"

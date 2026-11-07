@@ -1,0 +1,6 @@
+{
+    "name": "AGVS.UI",
+    "rootNamespace": "AGVS.UI",
+    "references": ["AGVS.Core", "AGVS.Scenarios", "Unity.InputSystem"],
+    "autoReferenced": true
+}

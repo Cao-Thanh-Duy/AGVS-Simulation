@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F16D_chen_banh
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: chen_banh
+  _code: 
+  _title: "Ch\xE8n b\xE1nh xe"
+  _category: "An to\xE0n"
+  _summary: "Hai kh\u1ED1i ch\xE8n b\xE1nh c\u1EA5t trong h\u1ED9p tr\xEAn th\xE2n xe; \u0111\u1EB7t v\xE0o b\xE1nh khi \u0111\u1ED7 \u0111\u1EC3 xe kh\xF4ng tr\xF4i."
+  _specs:
+  - _label: "S\u1ED1 l\u01B0\u1EE3ng"
+    _value: 2
+    _unit: 
+  - _label: "V\u1ECB tr\xED c\u1EA5t"
+    _value: "Tr\xEAn th\xE2n xe, sau cabin"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "H\u1ED9p tr\xEAn n\xF3c th\xE2n xe, ph\xEDa tr\xE1i, ngay sau cabin."
+  _usage: "Sau khi d\u1EEBng xe: v\u1EC1 N, phanh tay ON, t\u1EAFt m\xE1y, ra kh\u1ECFi cabin v\xE0 ch\xE8n b\xE1nh. C\u1EA5t ch\xE8n b\xE1nh tr\u01B0\u1EDBc khi cho xe ch\u1EA1y."
+  _inspection: "Ki\u1EC3m tra \u0111\u1EE7 2 ch\xE8n b\xE1nh xe khi nh\u1EADn ca."
+  _safetyNote: "Lu\xF4n ch\xE8n b\xE1nh khi \u0111\u1ED7 xe \u0111\u1EC3 ki\u1EC3m tra (vd. d\u1EA7u h\u1ED9p s\u1ED1) ho\u1EB7c r\u1EDDi xe."
+  _source: "M-096 m\u1EE5c 7.4 (ki\u1EC3m tra d\u1EA7u h\u1ED9p s\u1ED1: c\xE0i phanh tay v\xE0 ch\xE8n b\xE1nh); quy tr\xECnh nh\u1EADn ca"

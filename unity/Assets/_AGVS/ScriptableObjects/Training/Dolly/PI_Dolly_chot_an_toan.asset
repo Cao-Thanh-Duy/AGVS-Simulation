@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Dolly_chot_an_toan
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: chot_an_toan
+  _code: DL-05
+  _title: "Ch\u1ED1t an to\xE0n (sau & h\xF4ng)"
+  _category: "Gi\u1EEF t\u1EA3i"
+  _summary: "Ch\u1ED1t an to\xE0n gi\u1EEF th\xF9ng kh\xF4ng tr\u01B0\u1EE3t ra ngo\xE0i khi dolly di chuy\u1EC3n tr\xEAn s\xE2n \u0111\u1ED7. Ch\u1ED1t h\xF4ng (hai b\xEAn, theo ph\u01B0\u01A1ng x\u1EBFp h\xE0ng) c\xF3 l\xF2 xo v\xE0 tay n\u1EAFm; kho\u1EA3ng gi\u1EEFa hai ch\u1ED1t h\xF4ng l\xE0 chi\u1EC1u r\u1ED9ng l\u1ECDt l\xF2ng 1.560 mm. Ch\u1ED1t sau c\xF3 d\xE2y x\xEDch gi\u1EEF ch\u1ED1t v\xE0 kho\xE1 ch\u1ED1t t\u1EF1 \u0111\u1ED9ng."
+  _specs:
+  - _label: "Ch\u1ED1t h\xF4ng"
+    _value: "2, l\xF2 xo + tay n\u1EAFm"
+    _unit: 
+  - _label: "Ch\u1ED1t sau"
+    _value: "2, x\xEDch gi\u1EEF + kho\xE1 t\u1EF1 \u0111\u1ED9ng"
+    _unit: 
+  - _label: "Kho\u1EA3ng c\xE1ch 2 ch\u1ED1t h\xF4ng"
+    _value: 1.560
+    _unit: mm
+  _image: {fileID: 0}
+  _location: "Ch\u1ED1t h\xF4ng \u1EDF gi\u1EEFa hai m\xE9p tr\xE1i, ph\u1EA3i c\u1EE7a s\xE0n; ch\u1ED1t sau \u1EDF m\xE9p sau s\xE0n (ph\xEDa m\xF3c k\xE9o sau). S\u01A1n v\xE0ng, tay n\u1EAFm ch\u1ED1t h\xF4ng \u0111\u1ECF."
+  _usage: "H\u1EA1 ch\u1ED1t khi \u0111\u1EA9y th\xF9ng l\xEAn/xu\u1ED1ng; \u0111\u1EB7t th\xF9ng xong th\xEC b\u1EADt/g\xE0i ch\u1ED1t v\xE0 x\xE1c nh\u1EADn ch\u1ED1t \u1EDF v\u1ECB tr\xED kho\xE1."
+  _inspection: "Ch\u1ED1t b\u1EADt l\xEAn \u0111\u01B0\u1EE3c, l\xF2 xo c\xF2n, kh\xF4ng nghi\xEAng, kh\xF4ng m\u1EA5t tay n\u1EAFm; kho\xE1 ch\u1ED1t t\u1EF1 \u0111\u1ED9ng c\xF2n t\xE1c d\u1EE5ng; \u0111\u1EE7 s\u1ED1 l\u01B0\u1EE3ng."
+  _safetyNote: "Kh\xF4ng k\xE9o dolly c\xF3 t\u1EA3i khi ch\u1ED1t kh\xF4ng kho\xE1. Ch\u1ED1t h\xF4ng m\u1EA5t/h\u01B0/nghi\xEAng \u2192 kh\xF4ng d\xF9ng."
+  _source: "M-095 PL2 m\u1EE5c 3a, 4, 5 \"An to\xE0n\" (tr. 9-9 \u2013 9-11)"

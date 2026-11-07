@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_banh_truoc
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: banh_truoc
+  _code: F4D-008
+  _title: "B\xE1nh tr\u01B0\u1EDBc & nh\xEDp"
+  _category: "B\xE1nh & l\xE1i"
+  _summary: "Hai b\xE1nh tr\u01B0\u1EDBc \u0111\u1EE1 t\u1EA3i \u0111\u1EA7u xe v\xE0 \u0111\u1ED5i h\u01B0\u1EDBng theo v\xF4-l\u0103ng (l\xE1i hai b\xE1nh tr\u01B0\u1EDBc). B\u1ED9 nh\xEDp l\xE1 gi\u1EEFa khung v\xE0 c\u1EA7u tr\u01B0\u1EDBc gi\u1EA3m dao \u0111\u1ED9ng m\u1EB7t \u0111\u01B0\u1EDDng."
+  _specs:
+  - _label: "S\u1ED1 b\xE1nh"
+    _value: 2
+    _unit: 
+  - _label: "C\u1EE1 l\u1ED1p"
+    _value: 6.50/10
+    _unit: 
+  - _label: "\xC1p su\u1EA5t t\u1ED1i \u0111a"
+    _value: 60
+    _unit: psi
+  - _label: Treo
+    _value: "Nh\xEDp l\xE1"
+    _unit: 
+  - _label: "G\xF3c l\xE1i t\u1ED1i \u0111a"
+    _value: "~35\xB0 (minh ho\u1EA1)"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "D\u01B0\u1EDBi n\u1EAFp m\xE1y, hai b\xEAn \u0111\u1EA7u xe."
+  _usage: "L\xE1i b\u1EB1ng v\xF4-l\u0103ng; quan s\xE1t h\u01B0\u1EDBng b\xE1nh khi \u0111\xE1nh l\xE1i, nh\u1EA5t l\xE0 l\xFAc ti\u1EBFp c\u1EADn c\xE0ng k\xE9o ho\u1EB7c r\u1EBD v\u1EDBi \u0111o\xE0n mo\xF3c."
+  _inspection: "\u0110o \xE1p su\u1EA5t (t\u1ED1i \u0111a 60 psi); quan s\xE1t n\u1EE9t, m\xF2n, v\u1EADt nh\u1ECDn, \u0111\u1ED9 r\u01A1, \u0111ai \u1ED1c. Nh\xEDp: l\xE1 g\xE3y, l\u1EC7ch, l\u1ECFng k\u1EB9p, xe nghi\xEAng b\u1EA5t th\u01B0\u1EDDng."
+  _safetyNote: "Kh\xF4ng d\xF9ng l\u1ED1p non, r\xE1ch ho\u1EB7c v\u01B0\u1EE3t \xE1p su\u1EA5t. Kh\xF4ng d\xF9ng th\xF4ng s\u1ED1 l\u1ED1p c\u1EE7a F16D cho F4D."
+  _source: "M-095 m\u1EE5c 2.3.2.3 (tr. 2-5); Ch.4 (tr. 4-1 \u2013 4-2)"

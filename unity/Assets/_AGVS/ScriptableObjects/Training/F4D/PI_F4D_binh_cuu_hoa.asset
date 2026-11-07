@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F4D_binh_cuu_hoa
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: binh_cuu_hoa
+  _code: 
+  _title: "B\xECnh c\u1EE9u h\u1ECFa"
+  _category: "An to\xE0n"
+  _summary: "B\xECnh ch\u1EEFa ch\xE1y x\xE1ch tay g\u1EAFn tr\xEAn gi\xE1 \u1EDF m\u1EB7t sau cabin \u2014 thi\u1EBFt b\u1ECB PCCC ph\u1EA3i c\xF3 v\xE0 ph\u1EA3i ki\u1EC3m tra khi nh\u1EADn ca."
+  _specs:
+  - _label: "V\u1ECB tr\xED"
+    _value: "M\u1EB7t sau cabin, g\xF3c ph\u1EA3i"
+    _unit: 
+  - _label: "G\xE1 l\u1EAFp"
+    _value: "Gi\xE1 k\u1EB9p"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "M\u1EB7t sau cabin, g\xF3c ph\u1EA3i, ngo\xE0i k\xEDnh sau."
+  _usage: "Khi c\xF3 ch\xE1y nh\u1ECF: th\xE1o b\xECnh kh\u1ECFi gi\xE1, r\xFAt ch\u1ED1t an to\xE0n, h\u01B0\u1EDBng loa phun v\xE0o g\u1ED1c l\u1EEDa, b\xF3p c\xF2 v\xE0 qu\xE9t \u0111\u1EC1u; b\xE1o ngay cho ng\u01B0\u1EDDi ph\u1EE5 tr\xE1ch."
+  _inspection: "B\xECnh c\xF2n tr\xEAn gi\xE1, k\u1EB9p ch\u1EAFc, ch\u1ED1t v\xE0 ni\xEAm phong nguy\xEAn, kim \xE1p su\u1EA5t trong v\xF9ng cho ph\xE9p."
+  _safetyNote: "Ch\u1EC9 d\u1EADp \u0111\xE1m ch\xE1y nh\u1ECF khi b\u1EA3o \u0111\u1EA3m an to\xE0n cho b\u1EA3n th\xE2n; ch\xE1y l\u1EDBn ph\u1EA3i r\u1EDDi xa v\xE0 b\xE1o \u0111\u1ED9ng."
+  _source: "M-095 Ch.4 (thi\u1EBFt b\u1ECB PCCC tr\u01B0\u1EDBc ca). C\xE1ch d\xF9ng b\xECnh: h\u01B0\u1EDBng d\u1EABn PCCC chung"

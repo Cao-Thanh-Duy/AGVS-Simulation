@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3199954d874f91f4c9799db6f32982bd, type: 3}
+  m_Name: VS_F4D
+  m_EditorClassIdentifier: AGVS.Vehicles::AGVS.Vehicles.VehicleSoundSet
+  _output: {fileID: 8822787534925910845, guid: 53b408bd33f2ab04cae93d520195859d, type: 2}
+  _engineStart: {fileID: 8300000, guid: d2edfa19ac719aa43b28ef7fcb290a76, type: 3}
+  _idleLoop: {fileID: 8300000, guid: 50d67d9700cc00f44b65e57f5769c0a6, type: 3}
+  _forwardLoop: {fileID: 8300000, guid: 50d67d9700cc00f44b65e57f5769c0a6, type: 3}
+  _reverseLoop: {fileID: 8300000, guid: 50d67d9700cc00f44b65e57f5769c0a6, type: 3}
+  _engineStop: {fileID: 8300000, guid: c97d22cac5f957943ab452ad41e07185, type: 3}
+  _idleReferenceRpm: 830
+  _forwardReferenceRpm: 830
+  _reverseReferenceRpm: 830
+  _engineGain: 1
+  _crossfadeSeconds: 0.18
+  _maxEnginePitch: 3.1
+  _pitchFollowsSpeed: 1
+  _speedReferenceKmh: 28
+  _reverseBeep: {fileID: 8300000, guid: 47092ca6f4bd86640803c332c32c8232, type: 3}
+  _horn: {fileID: 8300000, guid: a4b19d38dd4ae81488f87e3ac2701df6, type: 3}
+  _fanLoop: {fileID: 8300000, guid: 1d628e475f9af134cb91680593febcfb, type: 3}
+  _beepGain: 1
+  _hornGain: 1
+  _fanGain: 0.5
+  _switchOn: {fileID: 8300000, guid: 338ad58259fb41148844ad1eb810fc8d, type: 3}
+  _switchOff: {fileID: 8300000, guid: 73015cd8aa0ad0b4e8e5ed4e5ff2f55e, type: 3}
+  _ignitionOn: {fileID: 8300000, guid: 123138b568ea01b44b72e77e5971e204, type: 3}
+  _ignitionStart: {fileID: 8300000, guid: b0dda967632eab042b37c85ae5aa1845, type: 3}
+  _ignitionOff: {fileID: 8300000, guid: 16c2afe38779c2c47924114057f8e36a, type: 3}
+  _doorOpen: {fileID: 0}
+  _doorClose: {fileID: 0}
+  _interactionGain: 0.8
+  _minDistance: 3
+  _maxDistance: 80

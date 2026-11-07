@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Towbar_tay_dat
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: tay_dat
+  _code: CK-03
+  _title: "Tay d\u1EAFt (quai n\u1EAFm)"
+  _category: "K\u1EBFt c\u1EA5u"
+  _summary: "C\xE1c quai n\u1EAFm tr\xEAn th\xE2n \u1ED1ng \u0111\u1EC3 ng\u01B0\u1EDDi h\u1ED7 tr\u1EE3 d\u1EAFt, \u0111\u1EA9y c\u1EA7n k\xE9o b\u1EB1ng tay khi \u0111\u01B0a \u0111\u1EA7u m\xF3c v\xE0o c\xE0ng tr\u01B0\u1EDBc t\xE0u bay ho\u1EB7c \u0111\u01B0a v\xF2ng m\xF3c t\u1EDBi xe."
+  _specs:
+  - _label: "S\u1ED1 quai"
+    _value: "2 c\u1EE5m (g\u1EA7n hai \u0111\u1EA7u c\u1EA7n)"
+    _unit: 
+  - _label: "Ng\u01B0\u1EDDi thao t\xE1c"
+    _value: "Nh\xE2n vi\xEAn th\xF4ng tho\u1EA1i / ng\u01B0\u1EDDi h\u1ED7 tr\u1EE3"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Tr\xEAn th\xE2n \u1ED1ng, g\u1EA7n hai \u0111\u1EA7u c\u1EA7n."
+  _usage: "N\u1EAFm quai \u0111\u1EC3 d\u1EAFt c\u1EA7n tr\xEAn hai b\xE1nh xe khi b\xE1nh \u0111ang h\u1EA1; \u0111\u1EA7u c\u1EA7n k\xE9o \u0111\u01B0\u1EE3c thi\u1EBFt k\u1EBF \u0111\u1EC3 m\u1ED9t ng\u01B0\u1EDDi l\u1EAFp/th\xE1o \u0111\u01B0\u1EE3c."
+  _inspection: "Quai kh\xF4ng cong, n\u1EE9t, kh\xF4ng l\u1ECFng ch\xE2n h\xE0n."
+  _safetyNote: "Nguy c\u01A1 k\u1EB9p tay, d\u1EADp ch\xE2n khi d\u1EAFt c\u1EA7n s\xE1t xe ho\u1EB7c c\xE0ng t\xE0u bay."
+  _source: "M-096 m\u1EE5c 8.3.1 c), 12.3.5 (tr. 8-19, 12-5); v\u1ECB tr\xED quai theo m\xF4 h\xECnh 3D"

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Dolly_san_xoay
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: san_xoay
+  _code: DL-02
+  _title: "S\xE0n xoay & thanh d\u1EABn h\u01B0\u1EDBng"
+  _category: "S\xE0n"
+  _summary: "M\u1EB7t s\xE0n \u0111\u1EB7t tr\xEAn m\xE2m xoay, quay \u0111\u01B0\u1EE3c tr\xF2n 360\xB0 \u0111\u1EC3 xoay h\u01B0\u1EDBng th\xF9ng h\xE0ng khi x\u1EBFp d\u1EE1 \u1EDF hai b\xEAn t\xE0u bay. Thanh d\u1EABn h\u01B0\u1EDBng hai \u0111\u1EA7u d\u1ECDc gi\u1EEF th\xF9ng kh\xF4ng tr\u01B0\u1EE3t theo chi\u1EC1u d\u1ECDc dolly. C\u1EA7n kho\xE1 (n\xFAm \u0111\u1ECF) tr\xEAn d\u1EA7m ngang tr\u01B0\u1EDBc gi\u1EEF s\xE0n kh\xF4ng t\u1EF1 xoay khi k\xE9o."
+  _specs:
+  - _label: "G\xF3c quay s\xE0n"
+    _value: 360
+    _unit: "\xB0"
+  - _label: "L\u1ECDt l\xF2ng"
+    _value: "1.560 \xD7 1.575"
+    _unit: mm
+  - _label: "Kho\xE1 s\xE0n xoay"
+    _value: "C\u1EA7n g\u1EA1t + ch\u1ED1t"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "To\xE0n b\u1ED9 m\u1EB7t s\xE0n ph\xEDa tr\xEAn khung, quay quanh t\xE2m dolly; c\u1EA7n kho\xE1 s\xE0n \u1EDF d\u1EA7m ngang ph\xEDa c\xE0ng k\xE9o."
+  _usage: "M\u1EDF kho\xE1, xoay s\xE0n v\u1EC1 \u0111\xFAng h\u01B0\u1EDBng x\u1EBFp d\u1EE1 khi dolly \u0111\xE3 d\u1EEBng; \u0111\xF3ng kho\xE1 s\xE0n v\xE0 kho\xE1 ch\u1ED1t an to\xE0n tr\u01B0\u1EDBc khi k\xE9o."
+  _inspection: "S\xE0n xoay \xEAm, kh\xF4ng k\u1EB9t; thanh d\u1EABn kh\xF4ng cong, kh\xF4ng k\u1EB9t d\u1ECB v\u1EADt; c\u1EA7n kho\xE1 s\xE0n g\xE0i ch\u1EAFc."
+  _safetyNote: "Kh\xF4ng xoay s\xE0n khi \u0111ang c\xF3 ng\u01B0\u1EDDi \u0111\u1EE9ng/\u0111\u1EA9y th\xF9ng tr\xEAn con l\u0103n."
+  _source: "M-095 PL2 m\u1EE5c 2 (s\xE0n quay 360\xB0), 3a (tr. 9-8 \u2013 9-9); thanh d\u1EABn h\u01B0\u1EDBng theo m\xF4 h\xECnh 3D"

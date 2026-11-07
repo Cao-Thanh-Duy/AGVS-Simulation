@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F16D_tong_quan
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: tong_quan
+  _code: F16D-026
+  _title: "Xe k\xE9o \u0111\u1EA9y t\xE0u bay BLISS-FOX F16D"
+  _category: "T\u1ED5ng quan"
+  _summary: "Xe k\xE9o \u0111\u1EA9y t\xE0u bay d\xF9ng c\u1EA7n k\xE9o \u0111\u1EA9y (towbar). \u0110\u1ED9ng c\u01A1 truy\u1EC1n m\xF4-men qua h\u1ED9p s\u1ED1 t\u1EF1 \u0111\u1ED9ng, hai tr\u1EE5c c\xE1c-\u0111\u0103ng t\u1EDBi c\u1EA3 c\u1EA7u tr\u01B0\u1EDBc v\xE0 c\u1EA7u sau \u2014 4 b\xE1nh \u0111\u1EC1u ch\u1EE7 \u0111\u1ED9ng. Xe ph\u1EA3i n\u1EB7ng \u0111\u1EC3 t\u1EA1o l\u1EF1c k\xE9o/\u0111\u1EA9y l\u1EDBn; k\xE9o/\u0111\u1EA9y \u0111\u01B0\u1EE3c CRJ, ATR 42/72, Embraer, A318\u2013A321, B737\u2026"
+  _specs:
+  - _label: "D\xE0i \xD7 r\u1ED9ng \xD7 cao"
+    _value: "5.706 \xD7 2.300 \xD7 2.100"
+    _unit: mm
+  - _label: "Tr\u1ECDng l\u01B0\u1EE3ng b\u1EA3n th\xE2n"
+    _value: 15.000
+    _unit: kg
+  - _label: "L\u1EF1c k\xE9o"
+    _value: 15
+    _unit: "t\u1EA5n l\u1EF1c"
+  - _label: "T\u1ED1c \u0111\u1ED9 t\u1ED1i \u0111a (ti\u1EBFn, kh\xF4ng t\u1EA3i)"
+    _value: 30
+    _unit: km/h
+  - _label: "Kho\u1EA3ng s\xE1ng g\u1EA7m"
+    _value: 280
+    _unit: mm
+  - _label: "\u0110\u1ED9ng c\u01A1"
+    _value: DEUTZ TCD2011, 76 kW
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Xe \u0111\u1EB7t gi\u1EEFa x\u01B0\u1EDFng, \u0111\u1EA7u xe (cabin) quay v\u1EC1 ph\xEDa c\u1EEDa."
+  _usage: "\u0110i quanh xe \u0111\u1EC3 t\xECm t\u1EEBng b\u1ED9 ph\u1EADn: nh\xECn v\xE0o b\u1ED9 ph\u1EADn \u0111\u1EC3 l\xE0m s\xE1ng, b\u1EA5m E \u0111\u1EC3 m\u1EDF th\u1EBB th\xF4ng tin. Ng\u1ED3i v\xE0o gh\u1EBF l\xE1i (nh\u1EAFm v\xE0o c\u1EEDa cabin, b\u1EA5m F) \u0111\u1EC3 t\xECm hi\u1EC3u b\u1EA3ng \u0111i\u1EC1u khi\u1EC3n."
+  _inspection: "Ki\u1EC3m tra ng\xE0y: khung v\u1ECF, k\xEDnh, g\u01B0\u01A1ng, \u0111\xE8n, g\u1EA1t m\u01B0a, thi\u1EBFt b\u1ECB PCCC; m\u1EE9c nhi\xEAn li\u1EC7u; khoang \u0111\u1ED9ng c\u01A1; h\u1EC7 th\u1ED1ng truy\u1EC1n \u0111\u1ED9ng, phanh, l\xE1i, th\u1EE7y l\u1EF1c, \u0111i\u1EC7n v\xE0 b\xE1o hi\u1EC7u."
+  _safetyNote: 
+  _source: "VJC-VJAA-M-096 m\u1EE5c 2.2\u20132.3, trang 2-2 \u2013 2-3; m\u1EE5c 7.1"

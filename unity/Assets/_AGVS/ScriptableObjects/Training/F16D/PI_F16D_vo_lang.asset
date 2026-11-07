@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F16D_vo_lang
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: vo_lang
+  _code: F16D-029
+  _title: "V\xF4-l\u0103ng l\xE1i"
+  _category: "\u0110i\u1EC1u khi\u1EC3n"
+  _summary: "V\xF4-l\u0103ng b\xEAn tr\xE1i cabin \u0111i\u1EC1u khi\u1EC3n h\u1EC7 th\u1ED1ng l\xE1i th\u1EE7y l\u1EF1c: 4 xy-lanh th\u1EE7y l\u1EF1c m\u1ED9t t\u1EA7ng \u0111i\u1EC1u khi\u1EC3n h\u01B0\u1EDBng quay c\u1EE7a c\u1EA3 4 b\xE1nh."
+  _specs:
+  - _label: "V\u1ECB tr\xED"
+    _value: "B\xEAn tr\xE1i cabin (s\u1ED1 4)"
+    _unit: 
+  - _label: "H\u1EC7 th\u1ED1ng"
+    _value: "L\xE1i th\u1EE7y l\u1EF1c"
+    _unit: 
+  - _label: "Xy-lanh l\xE1i"
+    _value: "4, m\u1ED9t t\u1EA7ng"
+    _unit: 
+  - _label: "Ch\u1EBF \u0111\u1ED9 l\xE1i"
+    _value: "2 b\xE1nh / 4 b\xE1nh / cua b\xF2"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Tr\u01B0\u1EDBc gh\u1EBF l\xE1i, b\xEAn tr\xE1i cabin."
+  _usage: "\u0110\xE1nh l\xE1i \xEAm, quan s\xE1t h\u01B0\u1EDBng b\xE1nh; ch\u1ECDn ch\u1EBF \u0111\u1ED9 l\xE1i ph\xF9 h\u1EE3p tr\u01B0\u1EDBc khi ch\u1EA1y."
+  _inspection: "T\u0129nh: n\u1ED5 m\xE1y, \u0111\xE1nh l\xE1i hai ph\xEDa r\u1ED3i tr\u1EA3 v\u1EC1 gi\u1EEFa \u2014 l\u1EF1c nh\u1EB9. Khi ch\u1EA1y: \u0111\xE1nh h\u1EBFt l\xE1i r\u1ED3i tr\u1EA3 v\u1EC1, kh\xF4ng ti\u1EBFng k\xEAu, c\xF3 xu h\u01B0\u1EDBng t\u1EF1 tr\u1EA3 v\u1EC1 gi\u1EEFa, v\xF4-l\u0103ng kh\xF4ng l\u1EC7ch."
+  _safetyNote: "L\xE1i n\u1EB7ng ho\u1EB7c m\u1EA5t tr\u1EE3 l\u1EF1c \u2192 d\u1EEBng xe an to\xE0n, b\xE1o k\u1EF9 thu\u1EADt. B\u01A1m \u0111i\u1EC7n kh\u1EA9n c\u1EA5p duy tr\xEC l\xE1i khi m\u1EA5t ngu\u1ED3n th\u1EE7y l\u1EF1c."
+  _source: "M-096 m\u1EE5c 2.3.2.8, 2.3.2.11, 2.4.1 (tr. 2-6 \u2013 2-11); m\u1EE5c 7.4"

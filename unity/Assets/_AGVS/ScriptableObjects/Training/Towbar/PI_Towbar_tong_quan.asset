@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Towbar_tong_quan
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: tong_quan
+  _code: CK-00
+  _title: "C\u1EA7n k\xE9o \u0111\u1EA9y HYDRO TOWA320S20RH1"
+  _category: "T\u1ED5ng quan"
+  _summary: "C\u1EA7n k\xE9o \u0111\u1EA9y n\u1ED1i xe k\xE9o \u0111\u1EA9y t\xE0u bay (F16D) v\u1EDBi c\xE0ng tr\u01B0\u1EDBc t\xE0u bay h\u1ECD A318/A319/A320/A321 (c\u1EA3 b\u1EA3n neo). \u1ED0ng th\xE9p d\xE0y, c\u1EE9ng truy\u1EC1n l\u1EF1c k\xE9o, \u0111\u1EA9y v\xE0 l\u1EF1c quay t\u1EEB xe sang c\xE0ng m\u0169i. M\u1ED9t \u0111\u1EA7u l\xE0 v\xF2ng tr\xF2n m\xF3c k\xE9o c\u1EAFm v\xE0o ch\u1ED1t k\xE9o c\u1EE7a xe, \u0111\u1EA7u kia l\xE0 m\xF3c n\u1ED1i c\xE0ng tr\u01B0\u1EDBc c\xF3 c\u01A1 c\u1EA5u kho\xE1 v\xE0 ch\u1ED1t c\u1EAFt b\u1EA3o v\u1EC7."
+  _specs:
+  - _label: "Chi\u1EC1u d\xE0i"
+    _value: 5.270
+    _unit: mm
+  - _label: "Chi\u1EC1u r\u1ED9ng"
+    _value: 904
+    _unit: mm
+  - _label: "Tr\u1ECDng l\u01B0\u1EE3ng"
+    _value: 260
+    _unit: kg
+  - _label: "V\xF2ng tr\xF2n m\xF3c k\xE9o"
+    _value: "C\u1ED1 \u0111\u1ECBnh, \xD8 trong 76,2"
+    _unit: mm
+  - _label: "T\u1ED1c \u0111\u1ED9 khi \u0111\u01B0\u1EE3c k\xE9o \u0111i"
+    _value: "\u2264 25"
+    _unit: km/h
+  - _label: "T\u1ED1c \u0111\u1ED9 khi k\xE9o \u0111\u1EA9y t\xE0u bay"
+    _value: "\u2264 15"
+    _unit: km/h
+  - _label: "Nhi\u1EC7t \u0111\u1ED9 s\u1EED d\u1EE5ng"
+    _value: "-20 \u0111\u1EBFn +60"
+    _unit: "\xB0C"
+  _image: {fileID: 0}
+  _location: "C\u1EA7n k\xE9o \u0111\u1EB7t tr\xEAn s\xE0n x\u01B0\u1EDFng, v\xF2ng m\xF3c k\xE9o cao ngang ch\u1ED1t m\xF3c k\xE9o c\u1EE7a xe F16D, b\xE1nh xe \u0111ang h\u1EA1."
+  _usage: "\u0110i quanh c\u1EA7n k\xE9o \u0111\u1EC3 t\xECm t\u1EEBng b\u1ED9 ph\u1EADn: nh\xECn v\xE0o b\u1ED9 ph\u1EADn \u0111\u1EC3 l\xE0m s\xE1ng, b\u1EA5m E \u0111\u1EC3 m\u1EDF th\u1EBB th\xF4ng tin. Tr\xECnh t\u1EF1 d\xF9ng: l\u1EAFp \u0111\u1EA7u m\xF3c v\xE0o c\xE0ng tr\u01B0\u1EDBc t\xE0u bay tr\u01B0\u1EDBc, sau \u0111\xF3 xe k\xE9o \u0111\u1EA9y m\u1EDBi ti\u1EBFp c\u1EADn v\xF2ng m\xF3c k\xE9o; th\xE1o theo th\u1EE9 t\u1EF1 ng\u01B0\u1EE3c l\u1EA1i."
+  _inspection: "Tr\u01B0\u1EDBc khi d\xF9ng (M-096 12.6): quan s\xE1t b\xEAn ngo\xE0i, r\xF2 r\u1EC9 d\u1EA7u \u1EDF \u0111\u1EA7u xy lanh; c\u01A1 c\u1EA5u n\xE2ng/h\u1EA1 v\xE0 m\u1EE9c d\u1EA7u thu\u1EF7 l\u1EF1c; b\xE1nh xe v\xE0 \xE1p su\u1EA5t h\u01A1i; ch\u1ED1t an to\xE0n, c\u1EA7n kho\xE1 m\xF3c v\xE0 \u0111\u1EA7u m\xF3c; s\u1ED1 l\u01B0\u1EE3ng v\xE0 ch\u1EE7ng lo\u1EA1i ch\u1ED1t d\u1EF1 ph\xF2ng."
+  _safetyNote: "Ch\u1EC9 d\xF9ng c\u1EA7n k\xE9o \u0111\xFAng lo\u1EA1i t\xE0u bay ghi tr\xEAn c\u1EA7n. Nguy c\u01A1 \u0111\u1EE5ng d\u1EADp b\xE0n tay, ng\xF3n tay v\xE0 ch\xE2n: kh\xF4ng \u0111\u1EE9ng gi\u1EEFa xe k\xE9o \u0111\u1EA9y v\xE0 c\u1EA7n k\xE9o \u0111\u1EA9y."
+  _source: "M-096 Ph\u1EE5 l\u1EE5c 3 m\u1EE5c 12.3.1\u201312.3.2 (tr. 12-3); m\u1EE5c 12.6"

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_F16D_moc_keo_truoc
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: moc_keo_truoc
+  _code: F16D-003
+  _title: "M\xF3c k\xE9o & ch\u1ED1t k\xE9o tr\u01B0\u1EDBc"
+  _category: "Khung & li\xEAn k\u1EBFt"
+  _summary: "M\xF3c k\xE9o m\u1ED9t t\u1EA7ng n\u1EB1m tr\xEAn \u0111\u01B0\u1EDDng tr\u1EE5c c\u1EE7a xe, \u0111\u1EC3 n\u1ED1i v\xF2ng m\xF3c c\u1EE7a c\u1EA7n k\xE9o \u0111\u1EA9y t\xE0u bay. Ch\u1ED1t k\xE9o h\xECnh tr\u1EE5 th\u1EB3ng \u0111\u1EE9ng, \u0111\u1EA7u ch\u1ED1t c\xF3 tay n\u1EAFm v\xE0 \u0111\u01B0\u1EE3c gi\u1EEF v\u1EDBi m\xF3c b\u1EB1ng x\xEDch th\xE9p."
+  _specs:
+  - _label: "Ki\u1EC3u"
+    _value: "M\xF3c m\u1ED9t t\u1EA7ng"
+    _unit: 
+  - _label: "V\u1ECB tr\xED"
+    _value: "\u0110\u1EA7u xe, tr\xEAn tr\u1EE5c gi\u1EEFa"
+    _unit: 
+  - _label: "Ch\u1ED1t k\xE9o"
+    _value: "Tr\u1EE5 \u0111\u1EE9ng, c\xF3 tay n\u1EAFm"
+    _unit: 
+  - _label: "Gi\u1EEF ch\u1ED1t"
+    _value: "X\xEDch th\xE9p"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "Ch\xEDnh gi\u1EEFa \u0111\u1EA7u xe, d\u01B0\u1EDBi c\u1EE5m \u0111\xE8n tr\u01B0\u1EDBc; m\xF3c lu\xF4n g\u1EAFn ch\u1EB7t v\u1EDBi xe."
+  _usage: "R\xFAt ch\u1ED1t, \u0111\u01B0a v\xF2ng m\xF3c c\u1EE7a c\u1EA7n k\xE9o v\xE0o h\u1ECDng m\xF3c \u0111\xFAng chi\u1EC1u cao, c\u1EAFm l\u1EA1i ch\u1ED1t h\u1EBFt h\xE0nh tr\xECnh r\u1ED3i ki\u1EC3m tra b\u1EB1ng m\u1EAFt/tay. Ch\u1EC9 di chuy\u1EC3n khi c\u1EA3 hai \u0111\u1EA7u c\u1EA7n k\xE9o \u0111\xE3 kh\xF3a v\xE0 ng\u01B0\u1EDDi ch\u1EC9 huy cho ph\xE9p."
+  _inspection: "Ch\u1ED1t \u0111\u1EE9ng v\xE0 x\xEDch gi\u1EEF ch\u1ED1t c\xF2n \u0111\u1EE7; m\xF3c kh\xF4ng n\u1EE9t, m\xF2n, bi\u1EBFn d\u1EA1ng; h\u1ECDng m\xF3c kh\xF4ng c\xF3 v\u1EADt c\u1EA3n."
+  _safetyNote: "Kh\xF4ng di chuy\u1EC3n khi ch\u1ED1t ch\u01B0a kh\xF3a ho\u1EB7c v\xF2ng c\u1EA7n k\xE9o ch\u01B0a ng\u1ED3i \u0111\xFAng h\u1ECDng m\xF3c. Kh\xF4ng \u0111\u1EE9ng gi\u1EEFa xe v\xE0 c\u1EA7n k\xE9o khi xe ch\u01B0a \u0111\u01B0\u1EE3c c\u1ED1 \u0111\u1ECBnh."
+  _source: "M-096 m\u1EE5c 2.3.2.3 (tr. 2-4); m\u1EE5c 7.1; Ch.8 k\xE9o \u0111\u1EA9y t\xE0u bay"

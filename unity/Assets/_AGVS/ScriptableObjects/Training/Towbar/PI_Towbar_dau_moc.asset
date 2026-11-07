@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffe46b8944f675442aa5f8de4913e112, type: 3}
+  m_Name: PI_Towbar_dau_moc
+  m_EditorClassIdentifier: AGVS.Training::AGVS.Training.PartInfo
+  _id: dau_moc
+  _code: CK-04
+  _title: "\u0110\u1EA7u m\xF3c n\u1ED1i c\xE0ng tr\u01B0\u1EDBc t\xE0u bay"
+  _category: "Li\xEAn k\u1EBFt"
+  _summary: "\u0110\u1EA7u c\u1EA7n ph\xEDa t\xE0u bay, \xF4m ch\u1ED1t k\xE9o tr\xEAn c\xE0ng m\u0169i. Thi\u1EBFt k\u1EBF \u0111\u1EC3 m\u1ED9t ng\u01B0\u1EDDi l\u1EAFp/th\xE1o d\u1EC5 d\xE0ng, c\xF3 c\u01A1 c\u1EA5u kho\xE1 ch\u1EAFc ch\u1EAFn, kh\xF4ng t\u1EF1 tu\u1ED9t ng\u1EABu nhi\xEAn v\xE0 ch\u1ED1ng hi\u1EC7n t\u01B0\u1EE3ng \u0111\u1EA7u b\u1ECB gi\xE3n r\u1ED9ng ra."
+  _specs:
+  - _label: "Lo\u1EA1i t\xE0u bay"
+    _value: "A318 / A319 / A320 / A321 (c\u1EA3 neo)"
+    _unit: 
+  - _label: "Kho\xE1"
+    _value: "C\xF3 c\u01A1 c\u1EA5u kho\xE1 (3)"
+    _unit: 
+  - _label: "Ch\u1ED1t b\u1EA3o v\u1EC7"
+    _value: "Ch\u1ED1t c\u1EAFt (shear pin)"
+    _unit: 
+  _image: {fileID: 0}
+  _location: "\u0110\u1EA7u c\u1EA7n \u0111\u1ED1i di\u1EC7n v\xF2ng m\xF3c k\xE9o (cu\u1ED1i th\xE2n \u1ED1ng, ph\xEDa trong x\u01B0\u1EDFng)."
+  _usage: "M\u1EDF kho\xE1 (3) \u2192 b\u01A1m tay h\u1EA1 b\xE1nh, n\xE2ng m\u0169i c\u1EA7n ngang v\u1ECB tr\xED l\u1EAFp \u2192 d\u1EAFt c\u1EA7n v\xE0o s\xE1t c\xE0ng t\xE0u bay \u2192 \u0111\xF3ng kho\xE1 (3) \u2192 l\u1EAFc nh\u1EB9, \u0111\u1EA3m b\u1EA3o m\xF3c \xF4m s\xE1t."
+  _inspection: "Ki\u1EC3m tra \u0111\u1EA7u m\xF3c kh\xF4ng n\u1EE9t, m\xF2n, bi\u1EBFn d\u1EA1ng; \u0111\u1ED9 r\u01A1; ghi ch\u1EE7ng lo\u1EA1i t\xE0u bay tr\xEAn c\u1EA7n c\xF2n \u0111\u1ECDc \u0111\u01B0\u1EE3c."
+  _safetyNote: "Sai lo\u1EA1i \u0111\u1EA7u n\u1ED1i c\xF3 th\u1EC3 l\xE0m h\u01B0 c\xE0ng m\u0169i. Ch\u1EC9 th\xE1o c\u1EA7n kh\u1ECFi t\xE0u bay khi c\u1EA7n \u0111\xE3 \u0111\u01B0\u1EE3c th\xE1o kh\u1ECFi xe k\xE9o \u0111\u1EA9y."
+  _source: "M-096 m\u1EE5c 8.3.1, 8.4.1, 12.3.3 v\u1ECB tr\xED 4, 12.3.5, 12.5.2 (tr. 8-19 \u2013 8-20, 12-4 \u2013 12-9)"
